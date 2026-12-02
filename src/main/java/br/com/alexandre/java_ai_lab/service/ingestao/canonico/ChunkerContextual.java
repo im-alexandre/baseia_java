@@ -71,11 +71,17 @@ public class ChunkerContextual {
         return List.copyOf(resultado);
     }
 
-    /** Exclui somente o ponto composto pelo título da seção, conservando seu nó na árvore. */
+    /**
+     * Omite headings numéricos em caixa alta sem conteúdo filho. Prosa no próprio bloco
+     * continua indexável; não se tenta separar um suposto título do restante do texto.
+     */
     private boolean tituloSecaoIsolado(No ancora, List<Parte> partes) {
-        return ancora.tipo() == ARTIGO && ancora.marcador() != null
-                && ancora.marcador().matches("\\d+\\.\\d+")
-                && partes.size() == 1 && partes.getFirst().noId().equals(ancora.id());
+        if (ancora.tipo() != ARTIGO || ancora.marcador() == null
+                || !ancora.marcador().matches("\\d+\\.\\d+")
+                || partes.size() != 1 || !partes.getFirst().noId().equals(ancora.id())) return false;
+        String titulo = ancora.texto().substring(ancora.marcador().length());
+        return titulo.codePoints().anyMatch(Character::isLetter)
+                && titulo.codePoints().noneMatch(Character::isLowerCase);
     }
 
     /** Divide textos grandes por espaço ou quebra, mantendo exatamente as sequências de caracteres. */

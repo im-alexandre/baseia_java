@@ -40,6 +40,9 @@ public class MineruReader {
         int paginaFisica = indice(pagina, "page_idx") + 1;
         List<JsonNode> blocos = new ArrayList<>();
         achatar(pagina.path("blocks"), blocos);
+        // Um contêiner pode omitir uma folha intermediária que ficou fora da lista.
+        // O índice global da página prevalece sobre a posição do contêiner no JSON.
+        blocos.sort(Comparator.comparingInt(bloco -> indice(bloco, "index")));
         String paginaImpressa = paginaImpressa(blocos);
         for (JsonNode bloco : blocos) {
             resultado.add(extrairBloco(bloco, paginaFisica, paginaImpressa));

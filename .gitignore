@@ -35,6 +35,7 @@ build/
 ### Local credentials ###
 .env
 .env.*
+/artifacts/ingestao-local/
 src/test/resources/*
 !src/test/resources/ingestao/
 src/test/resources/ingestao/*

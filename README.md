@@ -66,6 +66,49 @@ O modelo de embeddings também pode usar as propriedades do Spring AI para `base
 
 Com a configuração pronta, troque `/preparar` por `/indexar` na mesma requisição. Se houver alertas, a indexação retorna **409**; depois de revisar os casos, `?confirmarAlertas=true` permite a operação. Não há exclusão automática de pontos antigos numa reindexação: planeje a limpeza da versão/coleção quando os algoritmos de chunking mudarem.
 
+## Consulta local com hierarquia
+
+A página em `http://127.0.0.1:8080/` recebe uma pergunta e apresenta os dez pontos mais
+próximos, com pontuação, documento, versão, páginas ou âncora HTML e todos os níveis
+hierárquicos disponíveis. No formato MinerU, `ARTIGO` aparece como **Seção** e `INCISO`
+como **Item**; no HTML, os rótulos continuam **Artigo** e **Inciso**. O texto da fonte é
+exibido como texto, inclusive quando contém HTML ou LaTeX.
+
+`POST /retrieval`, com JSON `{"pergunta":"Como realizar o inventário de bens?"}`, usa o
+mesmo modelo, vetor nomeado e coleção da indexação. Retorna `colecao`, `pergunta` e
+`resultados`, cada qual com `score`, `texto`, `hierarquia` e referência de origem.
+O servidor fixa o limite em 10 e aceita perguntas de até 2.000 caracteres.
+
+Para repetir a execução local, configure o arquivo ignorado `.env.ingestao.local`:
+
+```dotenv
+SERVER_ADDRESS=127.0.0.1
+SERVER_PORT=8080
+SPRING_AI_MODEL_EMBEDDING=openai
+BASEIA_EMBEDDING_MODEL=text-embedding-3-small
+BASEIA_QDRANT_URL=http://127.0.0.1:6335
+BASEIA_QDRANT_COLLECTION=baseia_normas_leis_openai_20261113_v1
+BASEIA_QDRANT_VECTOR_NAME=dense
+BASEIA_HTTP_PROXY_ENABLED=true
+BASEIA_HTTP_PROXY_HOST=127.0.0.1
+BASEIA_HTTP_PROXY_PORT=18080
+```
+
+```powershell
+.\mvnw.cmd package
+.\scripts\iniciar-local.ps1
+```
+
+O script lê a chave de `OPENAI_API_KEY` já presente no ambiente ou da Run Configuration
+do IntelliJ em `.idea/workspace.xml`; não copia a chave para o arquivo dotenv. Desative
+o proxy na configuração local quando ele não for necessário. A configuração do script
+vale para seu processo; o Spring não carrega esse arquivo dotenv automaticamente em
+outras formas de execução. `-PrepararSomente` permite iniciar sem embeddings.
+
+O indexador envia embeddings e pontos em lotes de até 32. A revisão da execução com os
+exemplos está em [validação local](docs/validacao-ingestao-local.md); preparações e
+evidências completas ficam no diretório ignorado `artifacts/ingestao-local/`.
+
 ## Testes
 
 ```powershell

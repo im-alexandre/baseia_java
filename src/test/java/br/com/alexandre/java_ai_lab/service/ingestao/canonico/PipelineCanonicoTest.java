@@ -160,6 +160,16 @@ class PipelineCanonicoTest {
         assertEquals(1, lei.chunks().size());
     }
 
+    /** Prosa no mesmo bloco da seção não pode desaparecer junto com headings isolados. */
+    @Test
+    void preservaProsaNoProprioBlocoDaSecaoNumerica() {
+        String texto = "1.2. A unidade deverá registrar todos os bens.";
+        Preparacao resultado = preparador.norma("TESTE", "v1", List.of(
+                norma(ARTIGO, "1.2", texto, 1, 0, PaisNormativos.vazios())));
+        assertEquals(1, resultado.chunks().size());
+        assertEquals(texto, resultado.chunks().getFirst().texto());
+    }
+
     /** A redação citada não substitui a cadeia hierárquica do artigo alterador. */
     @Test
     void separaArtigosPropriosDeDispositivosCitados() {

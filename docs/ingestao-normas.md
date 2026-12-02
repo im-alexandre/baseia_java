@@ -64,7 +64,7 @@ O payload tem campos planos para filtros e citação, com `hierarchy` **separado
 
 Não há `section_map` embutido no texto, nem `bbox`, contadores temporários, estado de revisão ou `origens` completos em cada ponto. Para leis, o payload inclui também `source_anchor` quando disponível. A proveniência detalhada pertence ao documento canônico, que hoje é devolvido pelo endpoint de preparo e **ainda não possui persistência própria**.
 
-O `IndexadorQdrant` usa os vetores nomeados configurados (`dense` por padrão), `PUT` em lotes de 32 pontos e IDs derivados dos chunks. A coleção é criada se não existir. Em coleção existente, formato/dimensões do vetor precisam ser compatíveis. **Reindexação não remove automaticamente pontos anteriores** cujos IDs deixaram de existir.
+O `IndexadorQdrant` usa os vetores nomeados configurados (`dense` por padrão), embeddings e `PUT` em lotes de até 32 entradas e IDs derivados dos chunks. A coleção é criada se não existir. Em coleção existente, formato/dimensões do vetor precisam ser compatíveis. **Reindexação não remove automaticamente pontos anteriores** cujos IDs deixaram de existir.
 
 ## Revisão e limitações
 
@@ -75,7 +75,7 @@ O `IndexadorQdrant` usa os vetores nomeados configurados (`dense` por padrão), 
 - Hifens em quebras de linha, como `pedi-\ndos`, geram `HIFENIZACAO_AMBIGUA`. Não se remove automaticamente o hífen: pode pertencer a um termo composto. O texto fiel continua disponível para conferência.
 - `IndexadorQdrant` exige confirmação explícita na presença de alertas. `GLIFO_NAO_MAPEADO` bloqueia a indexação mesmo com confirmação, pois não existe substituição automática confiável.
 - `continuaAnterior` é mantido na proveniência; a associação semântica usa a hierarquia, não confia no sinal isolado do MinerU.
-- Não há avaliação de vigência, consolidação de alterações legislativas, reranker, retrieval, agentes nem chat nesta fase.
+- A página local consulta dez vizinhos no vetor denso da mesma coleção e apresenta texto e hierarquia. Não há avaliação de vigência, consolidação de alterações legislativas, reranker, agentes nem geração de respostas.
 - Os exemplos MinerU em `src/main/resources/exemplos/extracao_mineru_2` podem ser usados em auditoria manual; os testes unitários usam dados sintéticos. MAPCONT não possui uma abertura `CAPÍTULO` compatível com este parser SGM e requer política de classificação própria.
 
 ## Testes preservados

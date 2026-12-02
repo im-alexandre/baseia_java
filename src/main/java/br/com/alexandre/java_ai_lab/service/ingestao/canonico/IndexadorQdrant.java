@@ -26,12 +26,13 @@ public class IndexadorQdrant {
 
     /** Injeta opcionalmente EmbeddingModel; somente a rota de indexação depende dele. */
     public IndexadorQdrant(ObjectProvider<EmbeddingModel> modelos, QdrantPayloadBuilder payloads,
+                           RestClient.Builder builder,
                            @Value("${baseia.qdrant.url:http://localhost:6333}") String url,
                            @Value("${baseia.qdrant.collection:normas_v1}") String colecao,
                            @Value("${baseia.qdrant.vector-name:dense}") String vetorNome) {
         this.modelos = modelos;
         this.payloads = payloads;
-        this.cliente = RestClient.builder().baseUrl(url).build();
+        this.cliente = builder.baseUrl(url).build();
         this.colecao = colecao;
         this.vetorNome = vetorNome;
     }
@@ -50,28 +51,34 @@ public class IndexadorQdrant {
 
         boolean colecaoVerificada = false;
         int dimensoes = -1;
-        List<Map<String, Object>> lote = new ArrayList<>();
-        for (Chunk chunk : preparacao.chunks()) {
-            float[] vetor = modelo.embed(chunk.textoEmbedding());
-            if (vetor == null || vetor.length == 0) throw new IllegalStateException("Embedding vazio.");
-            if (!colecaoVerificada) {
-                dimensoes = vetor.length;
-                garantirColecao(dimensoes);
-                colecaoVerificada = true;
-            } else if (vetor.length != dimensoes) {
-                throw new IllegalStateException("O modelo retornou vetores com dimensões distintas.");
+        for (int inicio = 0; inicio < preparacao.chunks().size(); inicio += 32) {
+            List<Chunk> chunks = preparacao.chunks().subList(inicio,
+                    Math.min(inicio + 32, preparacao.chunks().size()));
+            // A mesma ordem liga cada embedding ao seu chunk; não se reordena o lote.
+            List<float[]> vetores = modelo.embed(chunks.stream().map(Chunk::textoEmbedding).toList());
+            if (vetores == null || vetores.size() != chunks.size()) {
+                throw new IllegalStateException("Quantidade de embeddings diferente da quantidade de chunks.");
             }
-            Map<String, Object> ponto = new LinkedHashMap<>();
-            ponto.put("id", chunk.id());
-            ponto.put("vector", Map.of(vetorNome, vetor));
-            ponto.put("payload", payloads.montar(preparacao.documento(), chunk));
-            lote.add(ponto);
-            if (lote.size() == 32) {
-                enviar(lote);
-                lote.clear();
+            List<Map<String, Object>> lote = new ArrayList<>();
+            for (int i = 0; i < chunks.size(); i++) {
+                float[] vetor = vetores.get(i);
+                if (vetor == null || vetor.length == 0) throw new IllegalStateException("Embedding vazio.");
+                if (!colecaoVerificada) {
+                    dimensoes = vetor.length;
+                    garantirColecao(dimensoes);
+                    colecaoVerificada = true;
+                } else if (vetor.length != dimensoes) {
+                    throw new IllegalStateException("O modelo retornou vetores com dimensões distintas.");
+                }
+                Chunk chunk = chunks.get(i);
+                Map<String, Object> ponto = new LinkedHashMap<>();
+                ponto.put("id", chunk.id());
+                ponto.put("vector", Map.of(vetorNome, vetor));
+                ponto.put("payload", payloads.montar(preparacao.documento(), chunk));
+                lote.add(ponto);
             }
+            enviar(lote);
         }
-        if (!lote.isEmpty()) enviar(lote);
         return preparacao.chunks().size();
     }
 

@@ -31,6 +31,18 @@ class MineruReaderTest {
         assertTrue(blocos.stream().noneMatch(b -> b.tipoOrigem().equals("list")));
     }
 
+    /** Um item fora do contêiner deve manter sua posição entre as folhas de uma lista. */
+    @Test
+    void intercalaFolhasExternasPeloIndiceGlobalDaPagina() {
+        var blocos = reader.ler(documento(pagina(0,
+                lista(5, bloco("text", 6, "a) primeiro"), bloco("text", 8, "c) terceiro"),
+                        bloco("text", 9, "d) quarto")),
+                bloco("text", 7, "b) segundo"))));
+        assertEquals(List.of("a) primeiro", "b) segundo", "c) terceiro", "d) quarto"),
+                blocos.stream().map(BlocoMineru::texto).toList());
+        assertEquals(List.of(6, 7, 8, 9), blocos.stream().map(BlocoMineru::indiceOrigem).toList());
+    }
+
     /** Preserva concatenação inline, HTML, LaTeX e a flag original, inclusive em marcadores. */
     @Test
     void preservaTextoCompostoEContinuacaoSemAplicarFiltros() {
