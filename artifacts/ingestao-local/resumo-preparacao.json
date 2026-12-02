@@ -1,0 +1,28 @@
+{
+  "norma": {
+    "nos": 1599,
+    "chunks": 1253,
+    "alertas": {
+      "SEQUENCIA_ALINEA": 12,
+      "HIFENIZACAO_AMBIGUA": 12,
+      "MARCADOR_REPETIDO": 1,
+      "SEQUENCIA_SUBALINEA": 3,
+      "OCR_I_OU_L": 13
+    },
+    "idsUnicos": true,
+    "paisInvalidos": 0,
+    "conteudoSubstantivoSemChunk": 0,
+    "maiorChunk": 2339,
+    "citacoes": 0
+  },
+  "lei": {
+    "nos": 296,
+    "chunks": 273,
+    "alertas": {},
+    "idsUnicos": true,
+    "paisInvalidos": 0,
+    "conteudoSubstantivoSemChunk": 0,
+    "maiorChunk": 526,
+    "citacoes": 14
+  }
+}

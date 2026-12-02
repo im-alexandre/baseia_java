@@ -1,0 +1,391 @@
+{
+  "colecao": "baseia_normas_leis_openai_20261113_v1",
+  "pergunta": "Como deve ser realizado o inventário de bens patrimoniais?",
+  "resultados": [
+    {
+      "id": "e1a9007d-d45a-3cbb-8b23-70f54c088104",
+      "score": 0.7211798,
+      "documento": "SGM-303",
+      "versao": "7REV",
+      "formato": "MINERU",
+      "texto": "III) na realização dos Inventários, os bens eventualmente encontrados sem nenhuma referência de registro, número patrimonial, símbolo, preço, data de aquisição ou outro elemento qualquer de identificação, deverão ser submetidos à avaliação da Comissão de Avaliação de Bens, a fim de serem devidamente registrados;",
+      "hierarquia": [
+        {
+          "tipo": "CAPITULO",
+          "marcador": "CAPÍTULO 2",
+          "titulo": "CAPÍTULO 2. CONTROLE PATRIMONIAL"
+        },
+        {
+          "tipo": "ARTIGO",
+          "marcador": "2.8",
+          "titulo": "2.8. CONTROLE DA MOVIMENTAÇÃO PATRIMONIAL"
+        },
+        {
+          "tipo": "INCISO",
+          "marcador": "2.8.5",
+          "titulo": "2.8.5. Inventário"
+        },
+        {
+          "tipo": "ALINEA",
+          "marcador": "c)",
+          "titulo": "c) Formalização do Inventário"
+        },
+        {
+          "tipo": "SUBALINEA",
+          "marcador": "III)",
+          "titulo": "III) na realização dos Inventários, os bens eventualmente encontrados sem nenhuma referência de registro, número patrimonial, símbolo, preço, data de aquisição ou outro elemento qualquer de identifica…"
+        }
+      ],
+      "paginaInicial": 55,
+      "paginaFinal": 55,
+      "ancora": null,
+      "citacao": false
+    },
+    {
+      "id": "fa0b6aee-b66f-366d-95b2-a31f1ecb520e",
+      "score": 0.7187419,
+      "documento": "SGM-303",
+      "versao": "7REV",
+      "formato": "MINERU",
+      "texto": "VII) a Comissão de Inventário ou o Encarregado do Inventário deverá, toda vez que comprovar a existência física de bens que julgar ociosos, recuperáveis, antieconômicos ou inservíveis/irrecuperáveis, registrar essa situação em seu relatório, a fim de que o Gestor de Bens Patrimoniais tome ciência do fato e adote as medidas cabíveis em cada caso;",
+      "hierarquia": [
+        {
+          "tipo": "CAPITULO",
+          "marcador": "CAPÍTULO 2",
+          "titulo": "CAPÍTULO 2. CONTROLE PATRIMONIAL"
+        },
+        {
+          "tipo": "ARTIGO",
+          "marcador": "2.8",
+          "titulo": "2.8. CONTROLE DA MOVIMENTAÇÃO PATRIMONIAL"
+        },
+        {
+          "tipo": "INCISO",
+          "marcador": "2.8.5",
+          "titulo": "2.8.5. Inventário"
+        },
+        {
+          "tipo": "ALINEA",
+          "marcador": "c)",
+          "titulo": "c) Formalização do Inventário"
+        },
+        {
+          "tipo": "SUBALINEA",
+          "marcador": "VII)",
+          "titulo": "VII) a Comissão de Inventário ou o Encarregado do Inventário deverá, toda vez que comprovar a existência física de bens que julgar ociosos, recuperáveis, antieconômicos ou inservíveis/irrecuperáveis, …"
+        }
+      ],
+      "paginaInicial": 55,
+      "paginaFinal": 55,
+      "ancora": null,
+      "citacao": false
+    },
+    {
+      "id": "dd3216e0-fcce-338e-a3d1-7836dd498493",
+      "score": 0.70465004,
+      "documento": "SGM-303",
+      "versao": "7REV",
+      "formato": "MINERU",
+      "texto": "VI)nenhum bem patrimonial poderá deixar de estar registrado em Inventário, devendo ser devidamente especificado com todas as suas características, parte identificadora (PI), número patrimonial, modelo, tipo, quantidade, localização e valor;",
+      "hierarquia": [
+        {
+          "tipo": "CAPITULO",
+          "marcador": "CAPÍTULO 2",
+          "titulo": "CAPÍTULO 2. CONTROLE PATRIMONIAL"
+        },
+        {
+          "tipo": "ARTIGO",
+          "marcador": "2.8",
+          "titulo": "2.8. CONTROLE DA MOVIMENTAÇÃO PATRIMONIAL"
+        },
+        {
+          "tipo": "INCISO",
+          "marcador": "2.8.5",
+          "titulo": "2.8.5. Inventário"
+        },
+        {
+          "tipo": "ALINEA",
+          "marcador": "c)",
+          "titulo": "c) Formalização do Inventário"
+        },
+        {
+          "tipo": "SUBALINEA",
+          "marcador": "VI)",
+          "titulo": "VI)nenhum bem patrimonial poderá deixar de estar registrado em Inventário, devendo ser devidamente especificado com todas as suas características, parte identificadora (PI), número patrimonial, modelo…"
+        }
+      ],
+      "paginaInicial": 55,
+      "paginaFinal": 55,
+      "ancora": null,
+      "citacao": false
+    },
+    {
+      "id": "e72eac34-28a8-3422-8656-4f83d303662f",
+      "score": 0.6913343,
+      "documento": "SGM-303",
+      "versao": "7REV",
+      "formato": "MINERU",
+      "texto": "VIII) após a realização da contagem física, o Gestor de Bens Patrimoniais deverá promover a verificação entre os registros apurados fisicamente, com aqueles contidos no Sistema de Controle Patrimonial (Ex.: SISBENS ou SINGRA);",
+      "hierarquia": [
+        {
+          "tipo": "CAPITULO",
+          "marcador": "CAPÍTULO 2",
+          "titulo": "CAPÍTULO 2. CONTROLE PATRIMONIAL"
+        },
+        {
+          "tipo": "ARTIGO",
+          "marcador": "2.8",
+          "titulo": "2.8. CONTROLE DA MOVIMENTAÇÃO PATRIMONIAL"
+        },
+        {
+          "tipo": "INCISO",
+          "marcador": "2.8.5",
+          "titulo": "2.8.5. Inventário"
+        },
+        {
+          "tipo": "ALINEA",
+          "marcador": "c)",
+          "titulo": "c) Formalização do Inventário"
+        },
+        {
+          "tipo": "SUBALINEA",
+          "marcador": "VIII)",
+          "titulo": "VIII) após a realização da contagem física, o Gestor de Bens Patrimoniais deverá promover a verificação entre os registros apurados fisicamente, com aqueles contidos no Sistema de Controle Patrimonial…"
+        }
+      ],
+      "paginaInicial": 55,
+      "paginaFinal": 55,
+      "ancora": null,
+      "citacao": false
+    },
+    {
+      "id": "0101f7ed-0c0c-303e-8533-fd0bace3889f",
+      "score": 0.6901471,
+      "documento": "SGM-303",
+      "versao": "7REV",
+      "formato": "MINERU",
+      "texto": "I) o Gestor de Bens Patrimoniais deverá solicitar ao OD a designação de um Encarregado do Inventário ou de uma Comissão de Inventário, quando necessário em face da quantidade de material a inventariar, a fim de efetuar a contagem física no prazo estabelecido. Nos casos de Inventário Rotativo e Inventário Mensal, o Encarregado do Inventário será o Relator da Gestão Patrimonial;",
+      "hierarquia": [
+        {
+          "tipo": "CAPITULO",
+          "marcador": "CAPÍTULO 2",
+          "titulo": "CAPÍTULO 2. CONTROLE PATRIMONIAL"
+        },
+        {
+          "tipo": "ARTIGO",
+          "marcador": "2.8",
+          "titulo": "2.8. CONTROLE DA MOVIMENTAÇÃO PATRIMONIAL"
+        },
+        {
+          "tipo": "INCISO",
+          "marcador": "2.8.5",
+          "titulo": "2.8.5. Inventário"
+        },
+        {
+          "tipo": "ALINEA",
+          "marcador": "c)",
+          "titulo": "c) Formalização do Inventário"
+        },
+        {
+          "tipo": "SUBALINEA",
+          "marcador": "I)",
+          "titulo": "I) o Gestor de Bens Patrimoniais deverá solicitar ao OD a designação de um Encarregado do Inventário ou de uma Comissão de Inventário, quando necessário em face da quantidade de material a inventariar…"
+        }
+      ],
+      "paginaInicial": 54,
+      "paginaFinal": 54,
+      "ancora": null,
+      "citacao": false
+    },
+    {
+      "id": "2c4e8d24-922f-31e1-9f75-5db57641c5fb",
+      "score": 0.6817572,
+      "documento": "SGM-303",
+      "versao": "7REV",
+      "formato": "MINERU",
+      "texto": "II) antes do inventário, o Gestor de Bens Patrimoniais deverá suspender toda escrituração do material a ser inventariado no Sistema de Controle Patrimonial;",
+      "hierarquia": [
+        {
+          "tipo": "CAPITULO",
+          "marcador": "CAPÍTULO 2",
+          "titulo": "CAPÍTULO 2. CONTROLE PATRIMONIAL"
+        },
+        {
+          "tipo": "ARTIGO",
+          "marcador": "2.8",
+          "titulo": "2.8. CONTROLE DA MOVIMENTAÇÃO PATRIMONIAL"
+        },
+        {
+          "tipo": "INCISO",
+          "marcador": "2.8.5",
+          "titulo": "2.8.5. Inventário"
+        },
+        {
+          "tipo": "ALINEA",
+          "marcador": "c)",
+          "titulo": "c) Formalização do Inventário"
+        },
+        {
+          "tipo": "SUBALINEA",
+          "marcador": "II)",
+          "titulo": "II) antes do inventário, o Gestor de Bens Patrimoniais deverá suspender toda escrituração do material a ser inventariado no Sistema de Controle Patrimonial;"
+        }
+      ],
+      "paginaInicial": 55,
+      "paginaFinal": 55,
+      "ancora": null,
+      "citacao": false
+    },
+    {
+      "id": "9004c0ec-fd15-320a-81e3-312115a92090",
+      "score": 0.6793361,
+      "documento": "SGM-303",
+      "versao": "7REV",
+      "formato": "MINERU",
+      "texto": "V) os bens patrimoniais não localizados no dia da verificação física, sem justificativa do responsável ou justificativa não aceita pela Comissão de Inventário ou pelo Encarregado do Inventário, serão considerados discrepantes e, nessa condição, deverão ser informados em relatório, a ser encaminhado ao Gestor de Bens Patrimoniais, para execução de providências cabíveis;",
+      "hierarquia": [
+        {
+          "tipo": "CAPITULO",
+          "marcador": "CAPÍTULO 2",
+          "titulo": "CAPÍTULO 2. CONTROLE PATRIMONIAL"
+        },
+        {
+          "tipo": "ARTIGO",
+          "marcador": "2.8",
+          "titulo": "2.8. CONTROLE DA MOVIMENTAÇÃO PATRIMONIAL"
+        },
+        {
+          "tipo": "INCISO",
+          "marcador": "2.8.5",
+          "titulo": "2.8.5. Inventário"
+        },
+        {
+          "tipo": "ALINEA",
+          "marcador": "c)",
+          "titulo": "c) Formalização do Inventário"
+        },
+        {
+          "tipo": "SUBALINEA",
+          "marcador": "V)",
+          "titulo": "V) os bens patrimoniais não localizados no dia da verificação física, sem justificativa do responsável ou justificativa não aceita pela Comissão de Inventário ou pelo Encarregado do Inventário, serão …"
+        }
+      ],
+      "paginaInicial": 55,
+      "paginaFinal": 55,
+      "ancora": null,
+      "citacao": false
+    },
+    {
+      "id": "6d70752c-8ac8-3fa8-9b99-bec32230557b",
+      "score": 0.6758437,
+      "documento": "SGM-303",
+      "versao": "7REV",
+      "formato": "MINERU",
+      "texto": "XI) os inventários serão encerrados pelo “Termo de Responsabilidade ou Termo de Responsabilidade de Incumbência (TRI)”, gerados pelo SISBENS, que deverá ser assinado, conforme o caso, pelo Encarregado do Inventário, Comissão de Inventário, Relator de Bens Patrimoniais, Encarregado de Incumbência, Agente Fiscal e OD; e",
+      "hierarquia": [
+        {
+          "tipo": "CAPITULO",
+          "marcador": "CAPÍTULO 2",
+          "titulo": "CAPÍTULO 2. CONTROLE PATRIMONIAL"
+        },
+        {
+          "tipo": "ARTIGO",
+          "marcador": "2.8",
+          "titulo": "2.8. CONTROLE DA MOVIMENTAÇÃO PATRIMONIAL"
+        },
+        {
+          "tipo": "INCISO",
+          "marcador": "2.8.5",
+          "titulo": "2.8.5. Inventário"
+        },
+        {
+          "tipo": "ALINEA",
+          "marcador": "c)",
+          "titulo": "c) Formalização do Inventário"
+        },
+        {
+          "tipo": "SUBALINEA",
+          "marcador": "XI)",
+          "titulo": "XI) os inventários serão encerrados pelo “Termo de Responsabilidade ou Termo de Responsabilidade de Incumbência (TRI)”, gerados pelo SISBENS, que deverá ser assinado, conforme o caso, pelo Encarregado…"
+        }
+      ],
+      "paginaInicial": 56,
+      "paginaFinal": 56,
+      "ancora": null,
+      "citacao": false
+    },
+    {
+      "id": "6b5d3eca-7ee3-3cd5-8013-76464936253d",
+      "score": 0.66596204,
+      "documento": "SGM-303",
+      "versao": "7REV",
+      "formato": "MINERU",
+      "texto": "IV) quando determinado bem móvel se encontrar fora de seu setor de localização, por motivos diversos, a Comissão de Inventário ou o Encarregado do Inventário poderá se valer do documento que o Encarregado de Incumbência apresentar no momento da verificação física, justificando a ausência do bem;",
+      "hierarquia": [
+        {
+          "tipo": "CAPITULO",
+          "marcador": "CAPÍTULO 2",
+          "titulo": "CAPÍTULO 2. CONTROLE PATRIMONIAL"
+        },
+        {
+          "tipo": "ARTIGO",
+          "marcador": "2.8",
+          "titulo": "2.8. CONTROLE DA MOVIMENTAÇÃO PATRIMONIAL"
+        },
+        {
+          "tipo": "INCISO",
+          "marcador": "2.8.5",
+          "titulo": "2.8.5. Inventário"
+        },
+        {
+          "tipo": "ALINEA",
+          "marcador": "c)",
+          "titulo": "c) Formalização do Inventário"
+        },
+        {
+          "tipo": "SUBALINEA",
+          "marcador": "IV)",
+          "titulo": "IV) quando determinado bem móvel se encontrar fora de seu setor de localização, por motivos diversos, a Comissão de Inventário ou o Encarregado do Inventário poderá se valer do documento que o Encarre…"
+        }
+      ],
+      "paginaInicial": 55,
+      "paginaFinal": 55,
+      "ancora": null,
+      "citacao": false
+    },
+    {
+      "id": "a7b4ec00-ebea-3f82-a847-eadd418fca9a",
+      "score": 0.65793383,
+      "documento": "SGM-303",
+      "versao": "7REV",
+      "formato": "MINERU",
+      "texto": "c) Formalização do Inventário",
+      "hierarquia": [
+        {
+          "tipo": "CAPITULO",
+          "marcador": "CAPÍTULO 2",
+          "titulo": "CAPÍTULO 2. CONTROLE PATRIMONIAL"
+        },
+        {
+          "tipo": "ARTIGO",
+          "marcador": "2.8",
+          "titulo": "2.8. CONTROLE DA MOVIMENTAÇÃO PATRIMONIAL"
+        },
+        {
+          "tipo": "INCISO",
+          "marcador": "2.8.5",
+          "titulo": "2.8.5. Inventário"
+        },
+        {
+          "tipo": "ALINEA",
+          "marcador": "c)",
+          "titulo": "c) Formalização do Inventário"
+        }
+      ],
+      "paginaInicial": 54,
+      "paginaFinal": 54,
+      "ancora": null,
+      "citacao": false
+    }
+  ]
+}

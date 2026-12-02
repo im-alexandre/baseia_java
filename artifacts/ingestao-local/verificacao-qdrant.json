@@ -1,0 +1,144 @@
+{
+  "colecao": "baseia_normas_leis_openai_20261113_v1",
+  "contagens": {
+    "SGM-303": 1253,
+    "LEI-14129": 273,
+    "total": 1526
+  },
+  "configuracaoVetores": {
+    "dense": {
+      "size": 1536,
+      "distance": "Cosine"
+    }
+  },
+  "payloadsConferidos": 1526,
+  "consultas": [
+    {
+      "consulta": "norma",
+      "pergunta": "Quais são as responsabilidades do Gestor de Bens Patrimoniais?",
+      "segundos": 0.429,
+      "resultados": 10,
+      "documentos": {
+        "SGM-303": 10
+      },
+      "primeiro": {
+        "id": "ce60deca-1b1d-306d-a1ad-37fb42d1d9df",
+        "score": 0.77151054,
+        "documento": "SGM-303",
+        "versao": "7REV",
+        "formato": "MINERU",
+        "texto": "b) responder pelo controle de localizações e responsabilidade dos bens móveis incorporados no Cadastro de Bens Móveis (CADBEM), dos bens de estoque registrados no Sistema de Controle de Estoque (SISTOQUE) e pelos bens intangíveis, todos constantes do SISBENS;",
+        "hierarquia": [
+          {
+            "tipo": "CAPITULO",
+            "marcador": "CAPÍTULO 1",
+            "titulo": "CAPÍTULO 1. ESTRUTURA BÁSICA DA GESTÃO PATRIMONIAL"
+          },
+          {
+            "tipo": "ARTIGO",
+            "marcador": "1.5",
+            "titulo": "1.5. COMPETÊNCIAS DOS AGENTES DA GESTÃO PATRIMONIAL"
+          },
+          {
+            "tipo": "INCISO",
+            "marcador": "1.5.4",
+            "titulo": "1.5.4. Gestor Patrimonial da OM e seu substituto"
+          },
+          {
+            "tipo": "ALINEA",
+            "marcador": "b)",
+            "titulo": "b) responder pelo controle de localizações e responsabilidade dos bens móveis incorporados no Cadastro de Bens Móveis (CADBEM), dos bens de estoque registrados no Sistema de Controle de Estoque (SISTO…"
+          }
+        ],
+        "paginaInicial": 24,
+        "paginaFinal": 24,
+        "ancora": null,
+        "citacao": false
+      }
+    },
+    {
+      "consulta": "lei",
+      "pergunta": "Quais são os princípios e diretrizes do Governo Digital?",
+      "segundos": 0.341,
+      "resultados": 10,
+      "documentos": {
+        "LEI-14129": 10
+      },
+      "primeiro": {
+        "id": "23b2e9ea-5ba3-3cb0-9929-5b38cf1c1323",
+        "score": 0.7129807,
+        "documento": "LEI-14129",
+        "versao": "2021",
+        "formato": "HTML",
+        "texto": "Art. 3º São princípios e diretrizes do Governo Digital e da eficiência pública:",
+        "hierarquia": [
+          {
+            "tipo": "CAPITULO",
+            "marcador": "CAPÍTULO I",
+            "titulo": "CAPÍTULO I. DISPOSIÇÕES GERAIS"
+          },
+          {
+            "tipo": "ARTIGO",
+            "marcador": "Art. 3º",
+            "titulo": "Art. 3º São princípios e diretrizes do Governo Digital e da eficiência pública:"
+          }
+        ],
+        "paginaInicial": null,
+        "paginaFinal": null,
+        "ancora": "art3",
+        "citacao": false
+      }
+    },
+    {
+      "consulta": "inventario",
+      "pergunta": "Como deve ser realizado o inventário de bens patrimoniais?",
+      "segundos": 0.319,
+      "resultados": 10,
+      "documentos": {
+        "SGM-303": 10
+      },
+      "primeiro": {
+        "id": "e1a9007d-d45a-3cbb-8b23-70f54c088104",
+        "score": 0.7211798,
+        "documento": "SGM-303",
+        "versao": "7REV",
+        "formato": "MINERU",
+        "texto": "III) na realização dos Inventários, os bens eventualmente encontrados sem nenhuma referência de registro, número patrimonial, símbolo, preço, data de aquisição ou outro elemento qualquer de identificação, deverão ser submetidos à avaliação da Comissão de Avaliação de Bens, a fim de serem devidamente registrados;",
+        "hierarquia": [
+          {
+            "tipo": "CAPITULO",
+            "marcador": "CAPÍTULO 2",
+            "titulo": "CAPÍTULO 2. CONTROLE PATRIMONIAL"
+          },
+          {
+            "tipo": "ARTIGO",
+            "marcador": "2.8",
+            "titulo": "2.8. CONTROLE DA MOVIMENTAÇÃO PATRIMONIAL"
+          },
+          {
+            "tipo": "INCISO",
+            "marcador": "2.8.5",
+            "titulo": "2.8.5. Inventário"
+          },
+          {
+            "tipo": "ALINEA",
+            "marcador": "c)",
+            "titulo": "c) Formalização do Inventário"
+          },
+          {
+            "tipo": "SUBALINEA",
+            "marcador": "III)",
+            "titulo": "III) na realização dos Inventários, os bens eventualmente encontrados sem nenhuma referência de registro, número patrimonial, símbolo, preço, data de aquisição ou outro elemento qualquer de identifica…"
+          }
+        ],
+        "paginaInicial": 55,
+        "paginaFinal": 55,
+        "ancora": null,
+        "citacao": false
+      }
+    }
+  ],
+  "aliases": {
+    "aliases": []
+  }
+}

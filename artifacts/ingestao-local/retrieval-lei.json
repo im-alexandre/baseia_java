@@ -1,0 +1,301 @@
+{
+  "colecao": "baseia_normas_leis_openai_20261113_v1",
+  "pergunta": "Quais são os princípios e diretrizes do Governo Digital?",
+  "resultados": [
+    {
+      "id": "23b2e9ea-5ba3-3cb0-9929-5b38cf1c1323",
+      "score": 0.7129807,
+      "documento": "LEI-14129",
+      "versao": "2021",
+      "formato": "HTML",
+      "texto": "Art. 3º São princípios e diretrizes do Governo Digital e da eficiência pública:",
+      "hierarquia": [
+        {
+          "tipo": "CAPITULO",
+          "marcador": "CAPÍTULO I",
+          "titulo": "CAPÍTULO I. DISPOSIÇÕES GERAIS"
+        },
+        {
+          "tipo": "ARTIGO",
+          "marcador": "Art. 3º",
+          "titulo": "Art. 3º São princípios e diretrizes do Governo Digital e da eficiência pública:"
+        }
+      ],
+      "paginaInicial": null,
+      "paginaFinal": null,
+      "ancora": "art3",
+      "citacao": false
+    },
+    {
+      "id": "0630c9dc-6560-34e1-b47a-d75250d84b69",
+      "score": 0.7108798,
+      "documento": "LEI-14129",
+      "versao": "2021",
+      "formato": "HTML",
+      "texto": "I - a desburocratização, a modernização, o fortalecimento e a simplificação da relação do poder público com a sociedade, mediante serviços digitais, acessíveis inclusive por dispositivos móveis;",
+      "hierarquia": [
+        {
+          "tipo": "CAPITULO",
+          "marcador": "CAPÍTULO I",
+          "titulo": "CAPÍTULO I. DISPOSIÇÕES GERAIS"
+        },
+        {
+          "tipo": "ARTIGO",
+          "marcador": "Art. 3º",
+          "titulo": "Art. 3º São princípios e diretrizes do Governo Digital e da eficiência pública:"
+        },
+        {
+          "tipo": "INCISO",
+          "marcador": "I -",
+          "titulo": "I - a desburocratização, a modernização, o fortalecimento e a simplificação da relação do poder público com a sociedade, mediante serviços digitais, acessíveis inclusive por dispositivos móveis;"
+        }
+      ],
+      "paginaInicial": null,
+      "paginaFinal": null,
+      "ancora": null,
+      "citacao": false
+    },
+    {
+      "id": "d72aea86-a50d-3404-bc0f-dca1572585c8",
+      "score": 0.7104145,
+      "documento": "LEI-14129",
+      "versao": "2021",
+      "formato": "HTML",
+      "texto": "Art. 15. A administração pública participará, de maneira integrada e cooperativa, da consolidação da Estratégia Nacional de Governo Digital, editada pelo Poder Executivo federal, que observará os princípios e as diretrizes de que trata o art. 3º desta Lei.",
+      "hierarquia": [
+        {
+          "tipo": "CAPITULO",
+          "marcador": "CAPÍTULO II",
+          "titulo": "CAPÍTULO II. DA DIGITALIZAÇÃO DA ADMINISTRAÇÃO PÚBLICA E DA PRESTAÇÃO DIGITAL DE SERVIÇOS PÚBLICOS - GOVERNO DIGITAL"
+        },
+        {
+          "tipo": "SECAO",
+          "marcador": "Seção II",
+          "titulo": "Seção II. Do Governo Digital"
+        },
+        {
+          "tipo": "ARTIGO",
+          "marcador": "Art. 15.",
+          "titulo": "Art. 15. A administração pública participará, de maneira integrada e cooperativa, da consolidação da Estratégia Nacional de Governo Digital, editada pelo Poder Executivo federal, que observará os prin…"
+        }
+      ],
+      "paginaInicial": null,
+      "paginaFinal": null,
+      "ancora": "art15",
+      "citacao": false
+    },
+    {
+      "id": "8f1d1bcb-d24c-3142-8dbc-d826cd72be78",
+      "score": 0.7038244,
+      "documento": "LEI-14129",
+      "versao": "2021",
+      "formato": "HTML",
+      "texto": "XXV - a adoção preferencial, no uso da internet e de suas aplicações, de tecnologias, de padrões e de formatos abertos e livres, conforme disposto no inciso V do caput do art. 24 e no art. 25 da Lei nº 12.965, de 23 de abril de 2014 (Marco Civil da Internet); e",
+      "hierarquia": [
+        {
+          "tipo": "CAPITULO",
+          "marcador": "CAPÍTULO I",
+          "titulo": "CAPÍTULO I. DISPOSIÇÕES GERAIS"
+        },
+        {
+          "tipo": "ARTIGO",
+          "marcador": "Art. 3º",
+          "titulo": "Art. 3º São princípios e diretrizes do Governo Digital e da eficiência pública:"
+        },
+        {
+          "tipo": "INCISO",
+          "marcador": "XXV -",
+          "titulo": "XXV - a adoção preferencial, no uso da internet e de suas aplicações, de tecnologias, de padrões e de formatos abertos e livres, conforme disposto no inciso V do caput do art. 24 e no art. 25 da Lei n…"
+        }
+      ],
+      "paginaInicial": null,
+      "paginaFinal": null,
+      "ancora": null,
+      "citacao": false
+    },
+    {
+      "id": "ed895b11-fe8f-3486-93d0-e5ca0f956267",
+      "score": 0.7018515,
+      "documento": "LEI-14129",
+      "versao": "2021",
+      "formato": "HTML",
+      "texto": "XXIII - a implantação do governo como plataforma e a promoção do uso de dados, preferencialmente anonimizados, por pessoas físicas e jurídicas de diferentes setores da sociedade, resguardado o disposto nos arts. 7º e 11 da Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais), com vistas, especialmente, à formulação de políticas públicas, de pesquisas científicas, de geração de negócios e de controle social;",
+      "hierarquia": [
+        {
+          "tipo": "CAPITULO",
+          "marcador": "CAPÍTULO I",
+          "titulo": "CAPÍTULO I. DISPOSIÇÕES GERAIS"
+        },
+        {
+          "tipo": "ARTIGO",
+          "marcador": "Art. 3º",
+          "titulo": "Art. 3º São princípios e diretrizes do Governo Digital e da eficiência pública:"
+        },
+        {
+          "tipo": "INCISO",
+          "marcador": "XXIII -",
+          "titulo": "XXIII - a implantação do governo como plataforma e a promoção do uso de dados, preferencialmente anonimizados, por pessoas físicas e jurídicas de diferentes setores da sociedade, resguardado o dispost…"
+        }
+      ],
+      "paginaInicial": null,
+      "paginaFinal": null,
+      "ancora": null,
+      "citacao": false
+    },
+    {
+      "id": "e88de6f0-0242-35dd-ad8d-99899cc876cc",
+      "score": 0.68805444,
+      "documento": "LEI-14129",
+      "versao": "2021",
+      "formato": "HTML",
+      "texto": "XXVI - a promoção do desenvolvimento tecnológico e da inovação no setor público.",
+      "hierarquia": [
+        {
+          "tipo": "CAPITULO",
+          "marcador": "CAPÍTULO I",
+          "titulo": "CAPÍTULO I. DISPOSIÇÕES GERAIS"
+        },
+        {
+          "tipo": "ARTIGO",
+          "marcador": "Art. 3º",
+          "titulo": "Art. 3º São princípios e diretrizes do Governo Digital e da eficiência pública:"
+        },
+        {
+          "tipo": "INCISO",
+          "marcador": "XXVI -",
+          "titulo": "XXVI - a promoção do desenvolvimento tecnológico e da inovação no setor público."
+        }
+      ],
+      "paginaInicial": null,
+      "paginaFinal": null,
+      "ancora": null,
+      "citacao": false
+    },
+    {
+      "id": "e5c985b1-f843-317c-ac9c-fd4319aa819e",
+      "score": 0.6871302,
+      "documento": "LEI-14129",
+      "versao": "2021",
+      "formato": "HTML",
+      "texto": "XXI - o apoio técnico aos entes federados para implantação e adoção de estratégias que visem à transformação digital da administração pública;",
+      "hierarquia": [
+        {
+          "tipo": "CAPITULO",
+          "marcador": "CAPÍTULO I",
+          "titulo": "CAPÍTULO I. DISPOSIÇÕES GERAIS"
+        },
+        {
+          "tipo": "ARTIGO",
+          "marcador": "Art. 3º",
+          "titulo": "Art. 3º São princípios e diretrizes do Governo Digital e da eficiência pública:"
+        },
+        {
+          "tipo": "INCISO",
+          "marcador": "XXI -",
+          "titulo": "XXI - o apoio técnico aos entes federados para implantação e adoção de estratégias que visem à transformação digital da administração pública;"
+        }
+      ],
+      "paginaInicial": null,
+      "paginaFinal": null,
+      "ancora": null,
+      "citacao": false
+    },
+    {
+      "id": "ef1714df-dcee-3d01-be71-d77a90c7b4c8",
+      "score": 0.68443537,
+      "documento": "LEI-14129",
+      "versao": "2021",
+      "formato": "HTML",
+      "texto": "I - estabelecer padrões nacionais para as soluções previstas nesta Seção;",
+      "hierarquia": [
+        {
+          "tipo": "CAPITULO",
+          "marcador": "CAPÍTULO II",
+          "titulo": "CAPÍTULO II. DA DIGITALIZAÇÃO DA ADMINISTRAÇÃO PÚBLICA E DA PRESTAÇÃO DIGITAL DE SERVIÇOS PÚBLICOS - GOVERNO DIGITAL"
+        },
+        {
+          "tipo": "SECAO",
+          "marcador": "Seção IV",
+          "titulo": "Seção IV. Dos Componentes do Governo Digital"
+        },
+        {
+          "tipo": "SUBSECAO",
+          "marcador": "Subseção III",
+          "titulo": "Subseção III. Das Plataformas de Governo Digital"
+        },
+        {
+          "tipo": "ARTIGO",
+          "marcador": "Art. 23.",
+          "titulo": "Art. 23. Poderá o Poder Executivo federal:"
+        },
+        {
+          "tipo": "INCISO",
+          "marcador": "I -",
+          "titulo": "I - estabelecer padrões nacionais para as soluções previstas nesta Seção;"
+        }
+      ],
+      "paginaInicial": null,
+      "paginaFinal": null,
+      "ancora": null,
+      "citacao": false
+    },
+    {
+      "id": "5a69e5f4-9236-3d2a-a90e-9033afb43413",
+      "score": 0.68408084,
+      "documento": "LEI-14129",
+      "versao": "2021",
+      "formato": "HTML",
+      "texto": "XX - o estímulo a ações educativas para qualificação dos servidores públicos para o uso das tecnologias digitais e para a inclusão digital da população;",
+      "hierarquia": [
+        {
+          "tipo": "CAPITULO",
+          "marcador": "CAPÍTULO I",
+          "titulo": "CAPÍTULO I. DISPOSIÇÕES GERAIS"
+        },
+        {
+          "tipo": "ARTIGO",
+          "marcador": "Art. 3º",
+          "titulo": "Art. 3º São princípios e diretrizes do Governo Digital e da eficiência pública:"
+        },
+        {
+          "tipo": "INCISO",
+          "marcador": "XX -",
+          "titulo": "XX - o estímulo a ações educativas para qualificação dos servidores públicos para o uso das tecnologias digitais e para a inclusão digital da população;"
+        }
+      ],
+      "paginaInicial": null,
+      "paginaFinal": null,
+      "ancora": null,
+      "citacao": false
+    },
+    {
+      "id": "f004fd74-bdc6-36df-b8ee-94d2171b804b",
+      "score": 0.6811077,
+      "documento": "LEI-14129",
+      "versao": "2021",
+      "formato": "HTML",
+      "texto": "X - a simplificação dos procedimentos de solicitação, oferta e acompanhamento dos serviços públicos, com foco na universalização do acesso e no autosserviço;",
+      "hierarquia": [
+        {
+          "tipo": "CAPITULO",
+          "marcador": "CAPÍTULO I",
+          "titulo": "CAPÍTULO I. DISPOSIÇÕES GERAIS"
+        },
+        {
+          "tipo": "ARTIGO",
+          "marcador": "Art. 3º",
+          "titulo": "Art. 3º São princípios e diretrizes do Governo Digital e da eficiência pública:"
+        },
+        {
+          "tipo": "INCISO",
+          "marcador": "X -",
+          "titulo": "X - a simplificação dos procedimentos de solicitação, oferta e acompanhamento dos serviços públicos, com foco na universalização do acesso e no autosserviço;"
+        }
+      ],
+      "paginaInicial": null,
+      "paginaFinal": null,
+      "ancora": null,
+      "citacao": false
+    }
+  ]
+}

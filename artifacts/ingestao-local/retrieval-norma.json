@@ -1,0 +1,341 @@
+{
+  "colecao": "baseia_normas_leis_openai_20261113_v1",
+  "pergunta": "Quais são as responsabilidades do Gestor de Bens Patrimoniais?",
+  "resultados": [
+    {
+      "id": "ce60deca-1b1d-306d-a1ad-37fb42d1d9df",
+      "score": 0.77151054,
+      "documento": "SGM-303",
+      "versao": "7REV",
+      "formato": "MINERU",
+      "texto": "b) responder pelo controle de localizações e responsabilidade dos bens móveis incorporados no Cadastro de Bens Móveis (CADBEM), dos bens de estoque registrados no Sistema de Controle de Estoque (SISTOQUE) e pelos bens intangíveis, todos constantes do SISBENS;",
+      "hierarquia": [
+        {
+          "tipo": "CAPITULO",
+          "marcador": "CAPÍTULO 1",
+          "titulo": "CAPÍTULO 1. ESTRUTURA BÁSICA DA GESTÃO PATRIMONIAL"
+        },
+        {
+          "tipo": "ARTIGO",
+          "marcador": "1.5",
+          "titulo": "1.5. COMPETÊNCIAS DOS AGENTES DA GESTÃO PATRIMONIAL"
+        },
+        {
+          "tipo": "INCISO",
+          "marcador": "1.5.4",
+          "titulo": "1.5.4. Gestor Patrimonial da OM e seu substituto"
+        },
+        {
+          "tipo": "ALINEA",
+          "marcador": "b)",
+          "titulo": "b) responder pelo controle de localizações e responsabilidade dos bens móveis incorporados no Cadastro de Bens Móveis (CADBEM), dos bens de estoque registrados no Sistema de Controle de Estoque (SISTO…"
+        }
+      ],
+      "paginaInicial": 24,
+      "paginaFinal": 24,
+      "ancora": null,
+      "citacao": false
+    },
+    {
+      "id": "db792555-5038-3b6c-803f-95137f0cf57e",
+      "score": 0.7699085,
+      "documento": "SGM-303",
+      "versao": "7REV",
+      "formato": "MINERU",
+      "texto": "1.5.3. Gestor de Bens Patrimoniais e seus substitutos\nCompetem ao Gestor de Bens Patrimoniais e seus substitutos, dentre outras atividades que guardam relação com as suas funções, as seguintes tarefas:",
+      "hierarquia": [
+        {
+          "tipo": "CAPITULO",
+          "marcador": "CAPÍTULO 1",
+          "titulo": "CAPÍTULO 1. ESTRUTURA BÁSICA DA GESTÃO PATRIMONIAL"
+        },
+        {
+          "tipo": "ARTIGO",
+          "marcador": "1.5",
+          "titulo": "1.5. COMPETÊNCIAS DOS AGENTES DA GESTÃO PATRIMONIAL"
+        },
+        {
+          "tipo": "INCISO",
+          "marcador": "1.5.3",
+          "titulo": "1.5.3. Gestor de Bens Patrimoniais e seus substitutos"
+        }
+      ],
+      "paginaInicial": 23,
+      "paginaFinal": 23,
+      "ancora": null,
+      "citacao": false
+    },
+    {
+      "id": "52121df0-779b-31a4-8838-e159e2a9fab7",
+      "score": 0.7342543,
+      "documento": "SGM-303",
+      "versao": "7REV",
+      "formato": "MINERU",
+      "texto": "i) organizar os inventários, no caso de transferência de responsabilidade, e assinar o respectivo termo de transferência com os demais agentes responsáveis;",
+      "hierarquia": [
+        {
+          "tipo": "CAPITULO",
+          "marcador": "CAPÍTULO 1",
+          "titulo": "CAPÍTULO 1. ESTRUTURA BÁSICA DA GESTÃO PATRIMONIAL"
+        },
+        {
+          "tipo": "ARTIGO",
+          "marcador": "1.5",
+          "titulo": "1.5. COMPETÊNCIAS DOS AGENTES DA GESTÃO PATRIMONIAL"
+        },
+        {
+          "tipo": "INCISO",
+          "marcador": "1.5.3",
+          "titulo": "1.5.3. Gestor de Bens Patrimoniais e seus substitutos"
+        },
+        {
+          "tipo": "ALINEA",
+          "marcador": "i)",
+          "titulo": "i) organizar os inventários, no caso de transferência de responsabilidade, e assinar o respectivo termo de transferência com os demais agentes responsáveis;"
+        }
+      ],
+      "paginaInicial": 23,
+      "paginaFinal": 23,
+      "ancora": null,
+      "citacao": false
+    },
+    {
+      "id": "69684a10-6e8a-30ee-8bcd-a98bd3575069",
+      "score": 0.7293025,
+      "documento": "SGM-303",
+      "versao": "7REV",
+      "formato": "MINERU",
+      "texto": "b) responder pelo controle de localizações e pelo correto uso dos bens compreendidos no acervo da sua incumbência;",
+      "hierarquia": [
+        {
+          "tipo": "CAPITULO",
+          "marcador": "CAPÍTULO 1",
+          "titulo": "CAPÍTULO 1. ESTRUTURA BÁSICA DA GESTÃO PATRIMONIAL"
+        },
+        {
+          "tipo": "ARTIGO",
+          "marcador": "1.5",
+          "titulo": "1.5. COMPETÊNCIAS DOS AGENTES DA GESTÃO PATRIMONIAL"
+        },
+        {
+          "tipo": "INCISO",
+          "marcador": "1.5.8",
+          "titulo": "1.5.8. Encarregados de Incumbências:"
+        },
+        {
+          "tipo": "ALINEA",
+          "marcador": "b)",
+          "titulo": "b) responder pelo controle de localizações e pelo correto uso dos bens compreendidos no acervo da sua incumbência;"
+        }
+      ],
+      "paginaInicial": 27,
+      "paginaFinal": 27,
+      "ancora": null,
+      "citacao": false
+    },
+    {
+      "id": "5cddef05-1c4d-3ce5-a95c-8dc22c1fe1ce",
+      "score": 0.72826874,
+      "documento": "SGM-303",
+      "versao": "7REV",
+      "formato": "MINERU",
+      "texto": "a) receber os bens patrimoniais sob a sua responsabilidade mediante inventário devi-damente conferido;",
+      "hierarquia": [
+        {
+          "tipo": "CAPITULO",
+          "marcador": "CAPÍTULO 1",
+          "titulo": "CAPÍTULO 1. ESTRUTURA BÁSICA DA GESTÃO PATRIMONIAL"
+        },
+        {
+          "tipo": "ARTIGO",
+          "marcador": "1.5",
+          "titulo": "1.5. COMPETÊNCIAS DOS AGENTES DA GESTÃO PATRIMONIAL"
+        },
+        {
+          "tipo": "INCISO",
+          "marcador": "1.5.8",
+          "titulo": "1.5.8. Encarregados de Incumbências:"
+        },
+        {
+          "tipo": "ALINEA",
+          "marcador": "a)",
+          "titulo": "a) receber os bens patrimoniais sob a sua responsabilidade mediante inventário devi-damente conferido;"
+        }
+      ],
+      "paginaInicial": 27,
+      "paginaFinal": 27,
+      "ancora": null,
+      "citacao": false
+    },
+    {
+      "id": "36596394-65bb-39e9-9d0a-58ffafbc96cf",
+      "score": 0.72769463,
+      "documento": "SGM-303",
+      "versao": "7REV",
+      "formato": "MINERU",
+      "texto": "f) determinar ao Gestor de Bens Patrimoniais que proceda, na época própria, o inventário dos bens sob sua custódia;",
+      "hierarquia": [
+        {
+          "tipo": "CAPITULO",
+          "marcador": "CAPÍTULO 1",
+          "titulo": "CAPÍTULO 1. ESTRUTURA BÁSICA DA GESTÃO PATRIMONIAL"
+        },
+        {
+          "tipo": "ARTIGO",
+          "marcador": "1.5",
+          "titulo": "1.5. COMPETÊNCIAS DOS AGENTES DA GESTÃO PATRIMONIAL"
+        },
+        {
+          "tipo": "INCISO",
+          "marcador": "1.5.1",
+          "titulo": "1.5.1. Ordenador de Despesa e seu substituto"
+        },
+        {
+          "tipo": "ALINEA",
+          "marcador": "f)",
+          "titulo": "f) determinar ao Gestor de Bens Patrimoniais que proceda, na época própria, o inventário dos bens sob sua custódia;"
+        }
+      ],
+      "paginaInicial": 22,
+      "paginaFinal": 22,
+      "ancora": null,
+      "citacao": false
+    },
+    {
+      "id": "715dd126-3a81-3e1d-92df-6fae145f5515",
+      "score": 0.727571,
+      "documento": "SGM-303",
+      "versao": "7REV",
+      "formato": "MINERU",
+      "texto": "o) manter em arquivo organizado as prestações de contas de bens patrimoniais e documentos que as validam, para efeitos de auditoria interna e externa.",
+      "hierarquia": [
+        {
+          "tipo": "CAPITULO",
+          "marcador": "CAPÍTULO 1",
+          "titulo": "CAPÍTULO 1. ESTRUTURA BÁSICA DA GESTÃO PATRIMONIAL"
+        },
+        {
+          "tipo": "ARTIGO",
+          "marcador": "1.5",
+          "titulo": "1.5. COMPETÊNCIAS DOS AGENTES DA GESTÃO PATRIMONIAL"
+        },
+        {
+          "tipo": "INCISO",
+          "marcador": "1.5.3",
+          "titulo": "1.5.3. Gestor de Bens Patrimoniais e seus substitutos"
+        },
+        {
+          "tipo": "ALINEA",
+          "marcador": "o)",
+          "titulo": "o) manter em arquivo organizado as prestações de contas de bens patrimoniais e documentos que as validam, para efeitos de auditoria interna e externa."
+        }
+      ],
+      "paginaInicial": 24,
+      "paginaFinal": 24,
+      "ancora": null,
+      "citacao": false
+    },
+    {
+      "id": "b5aea40c-a5d4-3e12-a8e0-5340c05bcd77",
+      "score": 0.72386396,
+      "documento": "SGM-303",
+      "versao": "7REV",
+      "formato": "MINERU",
+      "texto": "g) entregar os bens patrimoniais, por meio de inventário, e assinar o respectivo termo de transferência de responsabilidade, juntamente com o recebedor formalmente designado.",
+      "hierarquia": [
+        {
+          "tipo": "CAPITULO",
+          "marcador": "CAPÍTULO 1",
+          "titulo": "CAPÍTULO 1. ESTRUTURA BÁSICA DA GESTÃO PATRIMONIAL"
+        },
+        {
+          "tipo": "ARTIGO",
+          "marcador": "1.5",
+          "titulo": "1.5. COMPETÊNCIAS DOS AGENTES DA GESTÃO PATRIMONIAL"
+        },
+        {
+          "tipo": "INCISO",
+          "marcador": "1.5.8",
+          "titulo": "1.5.8. Encarregados de Incumbências:"
+        },
+        {
+          "tipo": "ALINEA",
+          "marcador": "g)",
+          "titulo": "g) entregar os bens patrimoniais, por meio de inventário, e assinar o respectivo termo de transferência de responsabilidade, juntamente com o recebedor formalmente designado."
+        }
+      ],
+      "paginaInicial": 27,
+      "paginaFinal": 27,
+      "ancora": null,
+      "citacao": false
+    },
+    {
+      "id": "c83b7fb4-1cab-3e22-9557-b95fcd058e2f",
+      "score": 0.71956015,
+      "documento": "SGM-303",
+      "versao": "7REV",
+      "formato": "MINERU",
+      "texto": "e) supervisionar, assinando posteriormente, a classificação lançada no Certificado de Recebimento de Bens (CRB) colado no verso das notas fiscais;",
+      "hierarquia": [
+        {
+          "tipo": "CAPITULO",
+          "marcador": "CAPÍTULO 1",
+          "titulo": "CAPÍTULO 1. ESTRUTURA BÁSICA DA GESTÃO PATRIMONIAL"
+        },
+        {
+          "tipo": "ARTIGO",
+          "marcador": "1.5",
+          "titulo": "1.5. COMPETÊNCIAS DOS AGENTES DA GESTÃO PATRIMONIAL"
+        },
+        {
+          "tipo": "INCISO",
+          "marcador": "1.5.3",
+          "titulo": "1.5.3. Gestor de Bens Patrimoniais e seus substitutos"
+        },
+        {
+          "tipo": "ALINEA",
+          "marcador": "e)",
+          "titulo": "e) supervisionar, assinando posteriormente, a classificação lançada no Certificado de Recebimento de Bens (CRB) colado no verso das notas fiscais;"
+        }
+      ],
+      "paginaInicial": 23,
+      "paginaFinal": 23,
+      "ancora": null,
+      "citacao": false
+    },
+    {
+      "id": "cb886588-fd29-343d-92da-40989e8e5547",
+      "score": 0.7170382,
+      "documento": "SGM-303",
+      "versao": "7REV",
+      "formato": "MINERU",
+      "texto": "c) zelar pela identificação dos bens existentes na incumbência;",
+      "hierarquia": [
+        {
+          "tipo": "CAPITULO",
+          "marcador": "CAPÍTULO 1",
+          "titulo": "CAPÍTULO 1. ESTRUTURA BÁSICA DA GESTÃO PATRIMONIAL"
+        },
+        {
+          "tipo": "ARTIGO",
+          "marcador": "1.5",
+          "titulo": "1.5. COMPETÊNCIAS DOS AGENTES DA GESTÃO PATRIMONIAL"
+        },
+        {
+          "tipo": "INCISO",
+          "marcador": "1.5.8",
+          "titulo": "1.5.8. Encarregados de Incumbências:"
+        },
+        {
+          "tipo": "ALINEA",
+          "marcador": "c)",
+          "titulo": "c) zelar pela identificação dos bens existentes na incumbência;"
+        }
+      ],
+      "paginaInicial": 27,
+      "paginaFinal": 27,
+      "ancora": null,
+      "citacao": false
+    }
+  ]
+}

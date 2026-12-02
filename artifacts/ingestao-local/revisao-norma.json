@@ -1,0 +1,1591 @@
+[
+  {
+    "alerta": {
+      "codigo": "SEQUENCIA_ALINEA",
+      "noId": "b7bef327-89d3-3688-90fb-3814d9322a7b",
+      "mensagem": "Sequência não consecutiva: k) → m) (esperado ordinal 12). Marcador preservado."
+    },
+    "fontes": [
+      {
+        "tipo": "ALINEA",
+        "marcador": "m)",
+        "paginaFisica": 16,
+        "paginaImpressa": "1-3",
+        "indice": 15,
+        "ancora": null,
+        "bbox": [
+          0.21,
+          0.825,
+          0.383,
+          0.842
+        ],
+        "continuaAnterior": false
+      }
+    ],
+    "marcador": "m)",
+    "texto": "m) Agentes Privados",
+    "hierarquia": [
+      "CAPÍTULO 1. ESTRUTURA BÁSICA DA GESTÃO PATRIMONIAL",
+      "1.3. ESTRUTURA ORGANIZACIONAL DA GESTÃO PATRIMONIAL",
+      "1.3.1. Para efeito de recebimento, distribuição, consumo e respectivos controles contábeis, fiscais e de tomada de contas dos bens patrimoniais, as OM da MB são classificadas segundo a sua natureza patrimonial, como:"
+    ],
+    "conferencia": "Texto conferido com os blocos do JSON de origem.",
+    "decisao": "Preservar literalmente para o teste local; eventual correção exige conferência do PDF original."
+  },
+  {
+    "alerta": {
+      "codigo": "HIFENIZACAO_AMBIGUA",
+      "noId": "029e7c99-ce27-3b44-bc4b-e126ae0723df",
+      "mensagem": "Palavra cortada entre linhas; conferir se o hífen pertence à grafia original."
+    },
+    "fontes": [
+      {
+        "tipo": "TEXTO",
+        "marcador": null,
+        "paginaFisica": 16,
+        "paginaImpressa": "1-3",
+        "indice": 16,
+        "ancora": null,
+        "bbox": [
+          0.137,
+          0.85,
+          0.907,
+          0.921
+        ],
+        "continuaAnterior": false
+      },
+      {
+        "tipo": "TEXTO",
+        "marcador": null,
+        "paginaFisica": 17,
+        "paginaImpressa": "1-4",
+        "indice": 2,
+        "ancora": null,
+        "bbox": [
+          0.091,
+          0.069,
+          0.5,
+          0.085
+        ],
+        "continuaAnterior": true
+      }
+    ],
+    "marcador": null,
+    "texto": "É a denominação utilizada para pessoas físicas ou jurídicas de direto privado, envolvidas em movimentações de material com as OM da MB. Os recebimentos de bens oriundos desses agentes devem ser realizados via sistema “Doações.gov.br”, conforme procedi-\nmento mencionado no Capítulo 2 destas Normas.",
+    "hierarquia": [
+      "CAPÍTULO 1. ESTRUTURA BÁSICA DA GESTÃO PATRIMONIAL",
+      "1.3. ESTRUTURA ORGANIZACIONAL DA GESTÃO PATRIMONIAL",
+      "1.3.1. Para efeito de recebimento, distribuição, consumo e respectivos controles contábeis, fiscais e de tomada de contas dos bens patrimoniais, as OM da MB são classificadas segundo a sua natureza patrimonial, como:",
+      "m) Agentes Privados"
+    ],
+    "conferencia": "Texto conferido com os blocos do JSON de origem.",
+    "decisao": "Preservar literalmente para o teste local; eventual correção exige conferência do PDF original."
+  },
+  {
+    "alerta": {
+      "codigo": "SEQUENCIA_ALINEA",
+      "noId": "c28c729b-4510-359a-bef3-708e6a84ed48",
+      "mensagem": "Sequência não consecutiva: k) → m) (esperado ordinal 12). Marcador preservado."
+    },
+    "fontes": [
+      {
+        "tipo": "ALINEA",
+        "marcador": "m)",
+        "paginaFisica": 22,
+        "paginaImpressa": "1-9",
+        "indice": 19,
+        "ancora": null,
+        "bbox": [
+          0.138,
+          0.721,
+          0.906,
+          0.763
+        ],
+        "continuaAnterior": false
+      }
+    ],
+    "marcador": "m)",
+    "texto": "m) responder pelo cumprimento dos prazos e formalidades para prestação de contas dos agentes responsáveis por bens à disposição da OM; e",
+    "hierarquia": [
+      "CAPÍTULO 1. ESTRUTURA BÁSICA DA GESTÃO PATRIMONIAL",
+      "1.5. COMPETÊNCIAS DOS AGENTES DA GESTÃO PATRIMONIAL",
+      "1.5.1. Ordenador de Despesa e seu substituto"
+    ],
+    "conferencia": "Texto conferido com os blocos do JSON de origem.",
+    "decisao": "Preservar literalmente para o teste local; eventual correção exige conferência do PDF original."
+  },
+  {
+    "alerta": {
+      "codigo": "SEQUENCIA_ALINEA",
+      "noId": "67ffb817-891c-3cd3-a0fb-1d0dcd0d7376",
+      "mensagem": "Sequência não consecutiva: k) → m) (esperado ordinal 12). Marcador preservado."
+    },
+    "fontes": [
+      {
+        "tipo": "ALINEA",
+        "marcador": "m)",
+        "paginaFisica": 24,
+        "paginaImpressa": "1-11",
+        "indice": 6,
+        "ancora": null,
+        "bbox": [
+          0.19,
+          0.226,
+          0.692,
+          0.242
+        ],
+        "continuaAnterior": false
+      }
+    ],
+    "marcador": "m)",
+    "texto": "m) organizar e instruir os processos de prestações de contas;",
+    "hierarquia": [
+      "CAPÍTULO 1. ESTRUTURA BÁSICA DA GESTÃO PATRIMONIAL",
+      "1.5. COMPETÊNCIAS DOS AGENTES DA GESTÃO PATRIMONIAL",
+      "1.5.3. Gestor de Bens Patrimoniais e seus substitutos"
+    ],
+    "conferencia": "Texto conferido com os blocos do JSON de origem.",
+    "decisao": "Preservar literalmente para o teste local; eventual correção exige conferência do PDF original."
+  },
+  {
+    "alerta": {
+      "codigo": "SEQUENCIA_ALINEA",
+      "noId": "fc1392ed-a549-3961-9b83-7e39cf0424f6",
+      "mensagem": "Sequência não consecutiva: k) → m) (esperado ordinal 12). Marcador preservado."
+    },
+    "fontes": [
+      {
+        "tipo": "ALINEA",
+        "marcador": "m)",
+        "paginaFisica": 25,
+        "paginaImpressa": "1-12",
+        "indice": 5,
+        "ancora": null,
+        "bbox": [
+          0.09,
+          0.303,
+          0.861,
+          0.398
+        ],
+        "continuaAnterior": false
+      }
+    ],
+    "marcador": "m)",
+    "texto": "m) relativo aos bens intangíveis, enquanto não estiverem disponíveis no SISBENS, e em conformidade com o disposto no art. 4.8 destas Normas, preencher planilha de registro de intangíveis, disponível na página da DFM na intranet, no caminho: Gestorias/Gestão Patrimonial/Planilha para controle de Bens Intangíveis; e",
+    "hierarquia": [
+      "CAPÍTULO 1. ESTRUTURA BÁSICA DA GESTÃO PATRIMONIAL",
+      "1.5. COMPETÊNCIAS DOS AGENTES DA GESTÃO PATRIMONIAL",
+      "1.5.4. Gestor Patrimonial da OM e seu substituto"
+    ],
+    "conferencia": "Texto conferido com os blocos do JSON de origem.",
+    "decisao": "Preservar literalmente para o teste local; eventual correção exige conferência do PDF original."
+  },
+  {
+    "alerta": {
+      "codigo": "SEQUENCIA_ALINEA",
+      "noId": "61fc4198-7bf3-30bb-97ae-02d6ea0779c8",
+      "mensagem": "Sequência não consecutiva: k) → m) (esperado ordinal 12). Marcador preservado."
+    },
+    "fontes": [
+      {
+        "tipo": "ALINEA",
+        "marcador": "m)",
+        "paginaFisica": 27,
+        "paginaImpressa": "1-14",
+        "indice": 8,
+        "ancora": null,
+        "bbox": [
+          0.142,
+          0.329,
+          0.813,
+          0.346
+        ],
+        "continuaAnterior": false
+      }
+    ],
+    "marcador": "m)",
+    "texto": "m) realizar, mensalmente, a compatibilização financeira entre o SINGRA e o SIAFI.",
+    "hierarquia": [
+      "CAPÍTULO 1. ESTRUTURA BÁSICA DA GESTÃO PATRIMONIAL",
+      "1.5. COMPETÊNCIAS DOS AGENTES DA GESTÃO PATRIMONIAL",
+      "1.5.7. Gestor de Material Controlado e seu substituto"
+    ],
+    "conferencia": "Texto conferido com os blocos do JSON de origem.",
+    "decisao": "Preservar literalmente para o teste local; eventual correção exige conferência do PDF original."
+  },
+  {
+    "alerta": {
+      "codigo": "SEQUENCIA_ALINEA",
+      "noId": "6ab6469c-66e1-3322-bb33-843bd7b14acf",
+      "mensagem": "Sequência não consecutiva: k) → m) (esperado ordinal 12). Marcador preservado."
+    },
+    "fontes": [
+      {
+        "tipo": "ALINEA",
+        "marcador": "m)",
+        "paginaFisica": 28,
+        "paginaImpressa": "1-15",
+        "indice": 11,
+        "ancora": null,
+        "bbox": [
+          0.138,
+          0.512,
+          0.906,
+          0.556
+        ],
+        "continuaAnterior": false
+      }
+    ],
+    "marcador": "m)",
+    "texto": "m) nas OMCI/OMCE, acusar, no SIAFI, recebimento dos bens móveis e intangíveis transferidos por outra OMCI/OMCE, fornecido por OMF ou adquirido por OME ou OMA;",
+    "hierarquia": [
+      "CAPÍTULO 1. ESTRUTURA BÁSICA DA GESTÃO PATRIMONIAL",
+      "1.5. COMPETÊNCIAS DOS AGENTES DA GESTÃO PATRIMONIAL",
+      "1.5.9. Fiel de Material e seus Ajudantes"
+    ],
+    "conferencia": "Texto conferido com os blocos do JSON de origem.",
+    "decisao": "Preservar literalmente para o teste local; eventual correção exige conferência do PDF original."
+  },
+  {
+    "alerta": {
+      "codigo": "SEQUENCIA_ALINEA",
+      "noId": "affaaa5b-0831-3de2-85bb-5d2206d7cbff",
+      "mensagem": "Sequência não consecutiva: k) → m) (esperado ordinal 12). Marcador preservado."
+    },
+    "fontes": [
+      {
+        "tipo": "ALINEA",
+        "marcador": "m)",
+        "paginaFisica": 29,
+        "paginaImpressa": "1-16",
+        "indice": 10,
+        "ancora": null,
+        "bbox": [
+          0.09,
+          0.355,
+          0.86,
+          0.398
+        ],
+        "continuaAnterior": false
+      }
+    ],
+    "marcador": "m)",
+    "texto": "m) nas OMAp consideradas OMCI, para fins patrimoniais, emitir os DH para apropriação/liquidação dos bens de estoque adquiridos pelas OMAC;",
+    "hierarquia": [
+      "CAPÍTULO 1. ESTRUTURA BÁSICA DA GESTÃO PATRIMONIAL",
+      "1.5. COMPETÊNCIAS DOS AGENTES DA GESTÃO PATRIMONIAL",
+      "1.5.10. Fiel de Suprimento e seus Ajudantes"
+    ],
+    "conferencia": "Texto conferido com os blocos do JSON de origem.",
+    "decisao": "Preservar literalmente para o teste local; eventual correção exige conferência do PDF original."
+  },
+  {
+    "alerta": {
+      "codigo": "HIFENIZACAO_AMBIGUA",
+      "noId": "5a1c68ca-33a1-323e-aafb-9e59e4853ddb",
+      "mensagem": "Palavra cortada entre linhas; conferir se o hífen pertence à grafia original."
+    },
+    "fontes": [
+      {
+        "tipo": "TEXTO",
+        "marcador": null,
+        "paginaFisica": 34,
+        "paginaImpressa": "2-3",
+        "indice": 14,
+        "ancora": null,
+        "bbox": [
+          0.137,
+          0.851,
+          0.907,
+          0.921
+        ],
+        "continuaAnterior": false
+      },
+      {
+        "tipo": "TEXTO",
+        "marcador": null,
+        "paginaFisica": 35,
+        "paginaImpressa": "2-4",
+        "indice": 2,
+        "ancora": null,
+        "bbox": [
+          0.138,
+          0.069,
+          0.457,
+          0.085
+        ],
+        "continuaAnterior": false
+      }
+    ],
+    "marcador": null,
+    "texto": "São bens não monetários, sem substância física, identificáveis, controlados pela UG e geradores de benefícios econômicos futuros ou serviços potenciais, como software, licenças, patentes, dentre outros. Os procedimentos para controle dos bens intangíveis estão dis-\nponíveis no Capítulo 4 destas Normas.",
+    "hierarquia": [
+      "CAPÍTULO 2. CONTROLE PATRIMONIAL",
+      "2.2. CLASSIFICAÇÃO DOS BENS PATRIMONIAIS",
+      "2.2.4. Bens Intangíveis"
+    ],
+    "conferencia": "Texto conferido com os blocos do JSON de origem.",
+    "decisao": "Preservar literalmente para o teste local; eventual correção exige conferência do PDF original."
+  },
+  {
+    "alerta": {
+      "codigo": "HIFENIZACAO_AMBIGUA",
+      "noId": "0c41481b-f801-3f02-a863-5359e6e625e2",
+      "mensagem": "Palavra cortada entre linhas; conferir se o hífen pertence à grafia original."
+    },
+    "fontes": [
+      {
+        "tipo": "TEXTO",
+        "marcador": null,
+        "paginaFisica": 36,
+        "paginaImpressa": "2-5",
+        "indice": 16,
+        "ancora": null,
+        "bbox": [
+          0.137,
+          0.851,
+          0.907,
+          0.919
+        ],
+        "continuaAnterior": false
+      },
+      {
+        "tipo": "TEXTO",
+        "marcador": null,
+        "paginaFisica": 37,
+        "paginaImpressa": "2-6",
+        "indice": 2,
+        "ancora": null,
+        "bbox": [
+          0.137,
+          0.069,
+          0.907,
+          0.111
+        ],
+        "continuaAnterior": true
+      }
+    ],
+    "marcador": null,
+    "texto": "É o documento revestido das formalidades legais previstas nas Normas SGM-301, emitido em decorrência de fornecimento de bem. Os principais documentos de despesa são as notas fiscais emitidas pelos fornecedores, as faturas emitidas por OMPS, as notas de en-\ntrega e as remessas/fatura de OMF. Também são considerados documentos de despesa as soluções das apurações administrativas dos bens patrimoniais extraviados.",
+    "hierarquia": [
+      "CAPÍTULO 2. CONTROLE PATRIMONIAL",
+      "2.5. DOCUMENTOS DE MOVIMENTAÇÃO PATRIMONIAL",
+      "2.5.1. Documentos de origem",
+      "a) Documento de Despesa"
+    ],
+    "conferencia": "Texto conferido com os blocos do JSON de origem.",
+    "decisao": "Preservar literalmente para o teste local; eventual correção exige conferência do PDF original."
+  },
+  {
+    "alerta": {
+      "codigo": "HIFENIZACAO_AMBIGUA",
+      "noId": "6fbfea80-0ff8-3245-a44f-34e9ac0d5d5c",
+      "mensagem": "Palavra cortada entre linhas; conferir se o hífen pertence à grafia original."
+    },
+    "fontes": [
+      {
+        "tipo": "TEXTO",
+        "marcador": null,
+        "paginaFisica": 37,
+        "paginaImpressa": "2-6",
+        "indice": 19,
+        "ancora": null,
+        "bbox": [
+          0.137,
+          0.876,
+          0.907,
+          0.92
+        ],
+        "continuaAnterior": false
+      },
+      {
+        "tipo": "TEXTO",
+        "marcador": null,
+        "paginaFisica": 38,
+        "paginaImpressa": "2-7",
+        "indice": 2,
+        "ancora": null,
+        "bbox": [
+          0.137,
+          0.068,
+          0.907,
+          0.163
+        ],
+        "continuaAnterior": true
+      }
+    ],
+    "marcador": null,
+    "texto": "É o documento, emitido no SISBENS pelas OMC, OMPS e OMCON, em que o Encarregado do CECO realiza a solicitação de material para consumo interno da própria OM, fa-\nbricação ou para aplicação/transformação/incorporação em outro bem (despesa de capital). O PIM deverá ser tramitado, exclusivamente via SISBENS, sendo vedado o trâmite do documento impresso. O modelo e as instruções de preenchimento encontram-se disponíveis no anexo S destas Normas.",
+    "hierarquia": [
+      "CAPÍTULO 2. CONTROLE PATRIMONIAL",
+      "2.5. DOCUMENTOS DE MOVIMENTAÇÃO PATRIMONIAL",
+      "2.5.2. Documentos de registro",
+      "b) Pedido Interno de Material (PIM)"
+    ],
+    "conferencia": "Texto conferido com os blocos do JSON de origem.",
+    "decisao": "Preservar literalmente para o teste local; eventual correção exige conferência do PDF original."
+  },
+  {
+    "alerta": {
+      "codigo": "SEQUENCIA_ALINEA",
+      "noId": "c25189d2-536b-3680-a273-c0431caf59da",
+      "mensagem": "Sequência não consecutiva: k) → m) (esperado ordinal 12). Marcador preservado."
+    },
+    "fontes": [
+      {
+        "tipo": "ALINEA",
+        "marcador": "m)",
+        "paginaFisica": 41,
+        "paginaImpressa": "2-10",
+        "indice": 5,
+        "ancora": null,
+        "bbox": [
+          0.209,
+          0.173,
+          0.397,
+          0.189
+        ],
+        "continuaAnterior": false
+      }
+    ],
+    "marcador": "m)",
+    "texto": "m) devolução ao paiol;",
+    "hierarquia": [
+      "CAPÍTULO 2. CONTROLE PATRIMONIAL",
+      "2.6. MOVIMENTAÇÃO DE RECEITA",
+      "2.6.1. Receita"
+    ],
+    "conferencia": "Texto conferido com os blocos do JSON de origem.",
+    "decisao": "Preservar literalmente para o teste local; eventual correção exige conferência do PDF original."
+  },
+  {
+    "alerta": {
+      "codigo": "HIFENIZACAO_AMBIGUA",
+      "noId": "97f66e8c-916b-36d3-9f84-f789f4350d64",
+      "mensagem": "Palavra cortada entre linhas; conferir se o hífen pertence à grafia original."
+    },
+    "fontes": [
+      {
+        "tipo": "TEXTO",
+        "marcador": null,
+        "paginaFisica": 44,
+        "paginaImpressa": "2-13",
+        "indice": 9,
+        "ancora": null,
+        "bbox": [
+          0.137,
+          0.721,
+          0.907,
+          0.841
+        ],
+        "continuaAnterior": false
+      },
+      {
+        "tipo": "TEXTO",
+        "marcador": null,
+        "paginaFisica": 44,
+        "paginaImpressa": "2-13",
+        "indice": 10,
+        "ancora": null,
+        "bbox": [
+          0.138,
+          0.851,
+          0.907,
+          0.893
+        ],
+        "continuaAnterior": false
+      },
+      {
+        "tipo": "TEXTO",
+        "marcador": null,
+        "paginaFisica": 44,
+        "paginaImpressa": "2-13",
+        "indice": 11,
+        "ancora": null,
+        "bbox": [
+          0.256,
+          0.903,
+          0.907,
+          0.92
+        ],
+        "continuaAnterior": false
+      },
+      {
+        "tipo": "TEXTO",
+        "marcador": null,
+        "paginaFisica": 45,
+        "paginaImpressa": "2-14",
+        "indice": 2,
+        "ancora": null,
+        "bbox": [
+          0.137,
+          0.069,
+          0.907,
+          0.111
+        ],
+        "continuaAnterior": true
+      },
+      {
+        "tipo": "TEXTO",
+        "marcador": null,
+        "paginaFisica": 45,
+        "paginaImpressa": "2-14",
+        "indice": 3,
+        "ancora": null,
+        "bbox": [
+          0.137,
+          0.121,
+          0.907,
+          0.163
+        ],
+        "continuaAnterior": false
+      },
+      {
+        "tipo": "TEXTO",
+        "marcador": null,
+        "paginaFisica": 45,
+        "paginaImpressa": "2-14",
+        "indice": 4,
+        "ancora": null,
+        "bbox": [
+          0.137,
+          0.173,
+          0.907,
+          0.215
+        ],
+        "continuaAnterior": false
+      }
+    ],
+    "marcador": null,
+    "texto": "Passo 1: o Gestor de Bens Patrimoniais da OMAp tipo OMCN, após o recebimento do documento de origem devidamente aceito, verifica se, conforme o caso, trata-se de serviços de terceiros ou material. Tratando-se de material, logo após, deverá verificar o correto preenchimento do CRB e determinar aos Agentes Subordinados sua incorporação no sistema de controle de bens;\nPasso 2: o Gestor de Bens Patrimoniais da OMAp tipo OMCN deverá encaminhar a nota fiscal ao Agente Financeiro da OMAC;\nPasso 3: o Agente Financeiro da OMAC deverá realizar a liquidação/pagamen-\nto da nota fiscal recebida, bem como a apropriação do bem no SIAFI, seguindo os regramen-\ntos para Compras Centralizadas disponíveis no MAPCONT;\nPasso 4: após a liquidação/pagamento, o Agente Financeiro da OMAC deverá transferir o saldo do bem, no SIAFI, para o COMIMSUP responsável pelo SIAFI da OMCN; e\nPasso 5: o Gestor de Bens Patrimoniais do COMIMSUP da OMAp tipo OMCN deverá apropriar no SIAFI o saldo recebido.",
+    "hierarquia": [
+      "CAPÍTULO 2. CONTROLE PATRIMONIAL",
+      "2.6. MOVIMENTAÇÃO DE RECEITA",
+      "2.6.2. A receita de um bem patrimonial compreende as seguintes fases:",
+      "e) Incorporação",
+      "III) em se tratando da relação entre OMAC x OMAp tipo OMCN, (Exemplo: Navio centralizado por determinado CeIM) deverão ser observados os seguintes procedimentos:"
+    ],
+    "conferencia": "Texto conferido com os blocos do JSON de origem.",
+    "decisao": "Preservar literalmente para o teste local; eventual correção exige conferência do PDF original."
+  },
+  {
+    "alerta": {
+      "codigo": "MARCADOR_REPETIDO",
+      "noId": "aafed8cd-fd97-3266-b596-457de385308e",
+      "mensagem": "Marcador repetido sob o mesmo pai; conferir a extração."
+    },
+    "fontes": [
+      {
+        "tipo": "SUBALINEA",
+        "marcador": "I)",
+        "paginaFisica": 48,
+        "paginaImpressa": "2-17",
+        "indice": 5,
+        "ancora": null,
+        "bbox": [
+          0.137,
+          0.225,
+          0.907,
+          0.267
+        ],
+        "continuaAnterior": false
+      }
+    ],
+    "marcador": "I)",
+    "texto": "I) baixa da redução a valor recuperável do patrimônio das OM, conforme procedimentos previstos no Capítulo 7 destas Normas; e",
+    "hierarquia": [
+      "CAPÍTULO 2. CONTROLE PATRIMONIAL",
+      "2.7. MOVIMENTAÇÃO DE DESPESA",
+      "2.7.1. Despesa",
+      "k) saída por extravio de bens em decorrência de culpa ou dolo do responsável, mediante apuração administrativa, conforme a seguir:"
+    ],
+    "conferencia": "Texto conferido com os blocos do JSON de origem.",
+    "decisao": "Preservar literalmente para o teste local; eventual correção exige conferência do PDF original."
+  },
+  {
+    "alerta": {
+      "codigo": "SEQUENCIA_SUBALINEA",
+      "noId": "aafed8cd-fd97-3266-b596-457de385308e",
+      "mensagem": "Sequência não consecutiva: II) → I) (esperado ordinal 3). Marcador preservado."
+    },
+    "fontes": [
+      {
+        "tipo": "SUBALINEA",
+        "marcador": "I)",
+        "paginaFisica": 48,
+        "paginaImpressa": "2-17",
+        "indice": 5,
+        "ancora": null,
+        "bbox": [
+          0.137,
+          0.225,
+          0.907,
+          0.267
+        ],
+        "continuaAnterior": false
+      }
+    ],
+    "marcador": "I)",
+    "texto": "I) baixa da redução a valor recuperável do patrimônio das OM, conforme procedimentos previstos no Capítulo 7 destas Normas; e",
+    "hierarquia": [
+      "CAPÍTULO 2. CONTROLE PATRIMONIAL",
+      "2.7. MOVIMENTAÇÃO DE DESPESA",
+      "2.7.1. Despesa",
+      "k) saída por extravio de bens em decorrência de culpa ou dolo do responsável, mediante apuração administrativa, conforme a seguir:"
+    ],
+    "conferencia": "Texto conferido com os blocos do JSON de origem.",
+    "decisao": "Preservar literalmente para o teste local; eventual correção exige conferência do PDF original."
+  },
+  {
+    "alerta": {
+      "codigo": "SEQUENCIA_ALINEA",
+      "noId": "fbf2be7b-99ee-384a-afa5-6f75706c5678",
+      "mensagem": "Sequência não consecutiva: k) → m) (esperado ordinal 12). Marcador preservado."
+    },
+    "fontes": [
+      {
+        "tipo": "ALINEA",
+        "marcador": "m)",
+        "paginaFisica": 48,
+        "paginaImpressa": "2-17",
+        "indice": 6,
+        "ancora": null,
+        "bbox": [
+          0.138,
+          0.277,
+          0.907,
+          0.318
+        ],
+        "continuaAnterior": false
+      }
+    ],
+    "marcador": "m)",
+    "texto": "m) baixa de depreciação cumulada, conforme procedimentos previstos no Capítulo 7 destas Normas.",
+    "hierarquia": [
+      "CAPÍTULO 2. CONTROLE PATRIMONIAL",
+      "2.7. MOVIMENTAÇÃO DE DESPESA",
+      "2.7.1. Despesa"
+    ],
+    "conferencia": "Texto conferido com os blocos do JSON de origem.",
+    "decisao": "Preservar literalmente para o teste local; eventual correção exige conferência do PDF original."
+  },
+  {
+    "alerta": {
+      "codigo": "HIFENIZACAO_AMBIGUA",
+      "noId": "3f9a385d-2c36-38e6-8d96-4ff55a4fab4c",
+      "mensagem": "Palavra cortada entre linhas; conferir se o hífen pertence à grafia original."
+    },
+    "fontes": [
+      {
+        "tipo": "TEXTO",
+        "marcador": null,
+        "paginaFisica": 50,
+        "paginaImpressa": "2-19",
+        "indice": 17,
+        "ancora": null,
+        "bbox": [
+          0.137,
+          0.825,
+          0.906,
+          0.919
+        ],
+        "continuaAnterior": false
+      },
+      {
+        "tipo": "TEXTO",
+        "marcador": null,
+        "paginaFisica": 51,
+        "paginaImpressa": "2-20",
+        "indice": 2,
+        "ancora": null,
+        "bbox": [
+          0.137,
+          0.069,
+          0.907,
+          0.136
+        ],
+        "continuaAnterior": true
+      }
+    ],
+    "marcador": null,
+    "texto": "O preço de aquisição de um bem patrimonial compreende o somatório do preço de custo discriminado no documento de despesa ou documento equivalente e das despesas de frete, seguros, impostos, treinamentos e outros serviços pagos para a sua entrega, admitindo-se o rateio destas despesas quando vários itens integrarem um mesmo documento. Pa-\nra as aquisições em moedas diferentes do dólar, as Adidâncias e Comissões Navais e de Defesa (mista) deverão utilizar a cotação do dólar do dia ou da Nota de Empenho, conforme o caso, para conversão a esta moeda.",
+    "hierarquia": [
+      "CAPÍTULO 2. CONTROLE PATRIMONIAL",
+      "2.8. CONTROLE DA MOVIMENTAÇÃO PATRIMONIAL",
+      "2.8.3. Preços",
+      "a) Preço de Aquisição"
+    ],
+    "conferencia": "Texto conferido com os blocos do JSON de origem.",
+    "decisao": "Preservar literalmente para o teste local; eventual correção exige conferência do PDF original."
+  },
+  {
+    "alerta": {
+      "codigo": "SEQUENCIA_SUBALINEA",
+      "noId": "c06f8211-85fb-3e44-93fa-259d954f39aa",
+      "mensagem": "Sequência não consecutiva: VIII) → XIX) (esperado ordinal 9). Marcador preservado."
+    },
+    "fontes": [
+      {
+        "tipo": "SUBALINEA",
+        "marcador": "XIX)",
+        "paginaFisica": 55,
+        "paginaImpressa": "2-24",
+        "indice": 9,
+        "ancora": null,
+        "bbox": [
+          0.137,
+          0.72,
+          0.906,
+          0.867
+        ],
+        "continuaAnterior": false
+      }
+    ],
+    "marcador": "XIX)",
+    "texto": "XIX) toda movimentação de material ocorrida após o início do inventário deverá ser registrada na gestão do mês subsequente. No caso de inventário anual, mensal ou rotativo realizado no mês de dezembro, os ajustes existentes deverão ser realizados até a data-limite prevista na Circular de Encerramento do Exercício Financeiro, da SGM. Quando houver transferência de responsabilidade, as correções deverão ser realizadas a partir do dia seguinte à passagem de função;",
+    "hierarquia": [
+      "CAPÍTULO 2. CONTROLE PATRIMONIAL",
+      "2.8. CONTROLE DA MOVIMENTAÇÃO PATRIMONIAL",
+      "2.8.5. Inventário",
+      "c) Formalização do Inventário"
+    ],
+    "conferencia": "Texto conferido com os blocos do JSON de origem.",
+    "decisao": "Preservar literalmente para o teste local; eventual correção exige conferência do PDF original."
+  },
+  {
+    "alerta": {
+      "codigo": "SEQUENCIA_SUBALINEA",
+      "noId": "558d413b-8bed-36a2-a814-5830feb0ce7e",
+      "mensagem": "Sequência não consecutiva: XIX) → X) (esperado ordinal 20). Marcador preservado."
+    },
+    "fontes": [
+      {
+        "tipo": "SUBALINEA",
+        "marcador": "X)",
+        "paginaFisica": 55,
+        "paginaImpressa": "2-24",
+        "indice": 10,
+        "ancora": null,
+        "bbox": [
+          0.138,
+          0.877,
+          0.906,
+          0.919
+        ],
+        "continuaAnterior": false
+      }
+    ],
+    "marcador": "X)",
+    "texto": "X) o inventário de transferência de responsabilidade será materializado pela Declaração de Passagem/Assunção de Função, conforme modelo constante no anexo R destas",
+    "hierarquia": [
+      "CAPÍTULO 2. CONTROLE PATRIMONIAL",
+      "2.8. CONTROLE DA MOVIMENTAÇÃO PATRIMONIAL",
+      "2.8.5. Inventário",
+      "c) Formalização do Inventário"
+    ],
+    "conferencia": "Texto conferido com os blocos do JSON de origem.",
+    "decisao": "Preservar literalmente para o teste local; eventual correção exige conferência do PDF original."
+  },
+  {
+    "alerta": {
+      "codigo": "HIFENIZACAO_AMBIGUA",
+      "noId": "795ae9b8-ecce-35cf-b47a-3d9d32bc5202",
+      "mensagem": "Palavra cortada entre linhas; conferir se o hífen pertence à grafia original."
+    },
+    "fontes": [
+      {
+        "tipo": "TEXTO",
+        "marcador": null,
+        "paginaFisica": 62,
+        "paginaImpressa": "3-5",
+        "indice": 14,
+        "ancora": null,
+        "bbox": [
+          0.137,
+          0.877,
+          0.908,
+          0.92
+        ],
+        "continuaAnterior": false
+      },
+      {
+        "tipo": "TEXTO",
+        "marcador": null,
+        "paginaFisica": 63,
+        "paginaImpressa": "3-6",
+        "indice": 2,
+        "ancora": null,
+        "bbox": [
+          0.137,
+          0.069,
+          0.908,
+          0.112
+        ],
+        "continuaAnterior": true
+      }
+    ],
+    "marcador": null,
+    "texto": "Consiste no isolamento do item de material em excesso (produtos químicos contaminados, material radioativo e outros), que não pode ser redistribuído, alienado ou destru-\nído, de modo a evitar riscos residuais à vida humana e ao meio ambiente. Também deverá ser confeccionado LVAD para destinação de material por esta modalidade.",
+    "hierarquia": [
+      "CAPÍTULO 3. DESTINAÇÃO DE MATERIAL",
+      "3.2. DESTINAÇÃO DEFINITIVA DE MATERIAL",
+      "3.2.1 Modalidades de Destinação Definitiva de Material",
+      "f) Confinamento"
+    ],
+    "conferencia": "Texto conferido com os blocos do JSON de origem.",
+    "decisao": "Preservar literalmente para o teste local; eventual correção exige conferência do PDF original."
+  },
+  {
+    "alerta": {
+      "codigo": "HIFENIZACAO_AMBIGUA",
+      "noId": "0ddea3cb-0d3a-3226-8d71-9a2c98e3e02a",
+      "mensagem": "Palavra cortada entre linhas; conferir se o hífen pertence à grafia original."
+    },
+    "fontes": [
+      {
+        "tipo": "TEXTO",
+        "marcador": null,
+        "paginaFisica": 104,
+        "paginaImpressa": "5-5",
+        "indice": 11,
+        "ancora": null,
+        "bbox": [
+          0.137,
+          0.564,
+          0.907,
+          0.685
+        ],
+        "continuaAnterior": false
+      }
+    ],
+    "marcador": null,
+    "texto": "Os bens patrimoniais adquiridos no exterior pelas OME, em atendimento aos pedi-\ndos das OM e, de acordo com os créditos autorizados, deverão ser solicitados via Sistema de\nObtenção da Marinha (SOMAR), e a compatibilização financeira entre os Sistemas de Contro-\nle Patrimonial e o SIAFI deverá ser realizada com base no MAPCONT. Esses procedimentos vi-\nsam atender às seguintes situações:",
+    "hierarquia": [
+      "CAPÍTULO 5. GESTÃO DE BENS PATRIMONIAIS DAS OMPS/OMF/OMCON/OMA/OMAC/OMAP/COMISSÕES NAVAIS/ADIDÂNCIAS E NAVIOS",
+      "5.6. GESTÃO PATRIMONIAL NAS COMISSÕES NAVAIS NO EXTERIOR (CNE)",
+      "5.6.2. Contabilização Patrimonial"
+    ],
+    "conferencia": "Texto conferido com os blocos do JSON de origem.",
+    "decisao": "Preservar literalmente para o teste local; eventual correção exige conferência do PDF original."
+  },
+  {
+    "alerta": {
+      "codigo": "HIFENIZACAO_AMBIGUA",
+      "noId": "47527532-e9fa-38f5-a0b0-f8abab85e705",
+      "mensagem": "Palavra cortada entre linhas; conferir se o hífen pertence à grafia original."
+    },
+    "fontes": [
+      {
+        "tipo": "TEXTO",
+        "marcador": null,
+        "paginaFisica": 105,
+        "paginaImpressa": "5-6",
+        "indice": 13,
+        "ancora": null,
+        "bbox": [
+          0.21,
+          0.903,
+          0.907,
+          0.919
+        ],
+        "continuaAnterior": false
+      },
+      {
+        "tipo": "TEXTO",
+        "marcador": null,
+        "paginaFisica": 106,
+        "paginaImpressa": "5-7",
+        "indice": 2,
+        "ancora": null,
+        "bbox": [
+          0.137,
+          0.069,
+          0.907,
+          0.163
+        ],
+        "continuaAnterior": true
+      }
+    ],
+    "marcador": null,
+    "texto": "Por ocasião da emissão das NL/NS correspondentes à referida transferência de sal-\ndos, deverão ser registrados, no campo observações do DH, os números das GRME e os valores correspondentes, de maneira individualizada, ou, caso tal guia não tenha sido emitida, deverá ser registrada a SE com os respectivos valores individuais. Tais valores deverão ser discriminados em moeda local, dólar americano e real.",
+    "hierarquia": [
+      "CAPÍTULO 5. GESTÃO DE BENS PATRIMONIAIS DAS OMPS/OMF/OMCON/OMA/OMAC/OMAP/COMISSÕES NAVAIS/ADIDÂNCIAS E NAVIOS",
+      "5.6. GESTÃO PATRIMONIAL NAS COMISSÕES NAVAIS NO EXTERIOR (CNE)",
+      "5.6.3. Controle Patrimonial das obtenções realizadas pela CNE, para os ODT/OC, visando suprir os Depósitos Primários e os CeIM",
+      "c) Após o cumprir o item acima, a CNE realiza a transferência dos saldos no SIAFI para a OMD, direcionando para uma das contas abaixo:",
+      "II) Bens Móveis - 1.2.3.1.1.07.02 (Importações em andamento)."
+    ],
+    "conferencia": "Texto conferido com os blocos do JSON de origem.",
+    "decisao": "Preservar literalmente para o teste local; eventual correção exige conferência do PDF original."
+  },
+  {
+    "alerta": {
+      "codigo": "HIFENIZACAO_AMBIGUA",
+      "noId": "bbbffd21-a6c2-3c1b-9400-687ae7ad5b6b",
+      "mensagem": "Palavra cortada entre linhas; conferir se o hífen pertence à grafia original."
+    },
+    "fontes": [
+      {
+        "tipo": "TEXTO",
+        "marcador": null,
+        "paginaFisica": 111,
+        "paginaImpressa": "5-12",
+        "indice": 23,
+        "ancora": null,
+        "bbox": [
+          0.137,
+          0.903,
+          0.906,
+          0.919
+        ],
+        "continuaAnterior": false
+      },
+      {
+        "tipo": "TEXTO",
+        "marcador": null,
+        "paginaFisica": 112,
+        "paginaImpressa": "5-13",
+        "indice": 2,
+        "ancora": null,
+        "bbox": [
+          0.137,
+          0.069,
+          0.907,
+          0.11
+        ],
+        "continuaAnterior": true
+      }
+    ],
+    "marcador": null,
+    "texto": "Adotadas as providências de regularização contábil, os COMIMSUP deverão extrair o Balan-\ncete Contábil do SIAFI, após o encerramento mensal, de modo a comprovar o batimento de saldos.",
+    "hierarquia": [
+      "CAPÍTULO 5. GESTÃO DE BENS PATRIMONIAIS DAS OMPS/OMF/OMCON/OMA/OMAC/OMAP/COMISSÕES NAVAIS/ADIDÂNCIAS E NAVIOS",
+      "5.8. GESTÃO PATRIMONIAL PARA OS NAVIOS",
+      "5.8.5. Mensalmente, após o fechamento do SISBENS, os COMIMSUP deverão realizar a compatibilização financeira com o SIAFI, conforme procedimentos disponíveis no MAPCONT."
+    ],
+    "conferencia": "Texto conferido com os blocos do JSON de origem.",
+    "decisao": "Preservar literalmente para o teste local; eventual correção exige conferência do PDF original."
+  },
+  {
+    "alerta": {
+      "codigo": "SEQUENCIA_ALINEA",
+      "noId": "fd277700-c146-3b3f-8bac-ad232126a3c2",
+      "mensagem": "Sequência não consecutiva: k) → m) (esperado ordinal 12). Marcador preservado."
+    },
+    "fontes": [
+      {
+        "tipo": "ALINEA",
+        "marcador": "m)",
+        "paginaFisica": 115,
+        "paginaImpressa": "6-2",
+        "indice": 7,
+        "ancora": null,
+        "bbox": [
+          0.138,
+          0.225,
+          0.907,
+          0.294
+        ],
+        "continuaAnterior": false
+      }
+    ],
+    "marcador": "m)",
+    "texto": "m) relatórios de NMB do CADBEM relativos à acréscimos de valor por modernização e reduções a valor recuperável ocorridas no mês, impressos e devidamente assinados pelos Responsáveis da Gestão Patrimonial (NMB tipos 2601 e 2505);",
+    "hierarquia": [
+      "CAPÍTULO 6. PRESTAÇÃO DE CONTAS",
+      "6.2. ORGANIZAÇÃO DA PRESTAÇÃO DE CONTAS MENSAL",
+      "6.2.1. Documentos para Prestação de Contas Mensal das OMCI, OMCN, OMCE e OMPS"
+    ],
+    "conferencia": "Texto conferido com os blocos do JSON de origem.",
+    "decisao": "Preservar literalmente para o teste local; eventual correção exige conferência do PDF original."
+  },
+  {
+    "alerta": {
+      "codigo": "SEQUENCIA_ALINEA",
+      "noId": "1002b44c-445c-33b3-9a34-28906df52ff5",
+      "mensagem": "Sequência não consecutiva: k) → m) (esperado ordinal 12). Marcador preservado."
+    },
+    "fontes": [
+      {
+        "tipo": "ALINEA",
+        "marcador": "m)",
+        "paginaFisica": 118,
+        "paginaImpressa": "6-5",
+        "indice": 10,
+        "ancora": null,
+        "bbox": [
+          0.209,
+          0.564,
+          0.66,
+          0.581
+        ],
+        "continuaAnterior": false
+      }
+    ],
+    "marcador": "m)",
+    "texto": "m) cópia dos Termos de Cessão, Doação ou Permuta; e",
+    "hierarquia": [
+      "CAPÍTULO 6. PRESTAÇÃO DE CONTAS",
+      "6.2. ORGANIZAÇÃO DA PRESTAÇÃO DE CONTAS MENSAL",
+      "6.2.4. Documentos para Prestação de Contas Mensal das Adidâncias"
+    ],
+    "conferencia": "Texto conferido com os blocos do JSON de origem.",
+    "decisao": "Preservar literalmente para o teste local; eventual correção exige conferência do PDF original."
+  },
+  {
+    "alerta": {
+      "codigo": "SEQUENCIA_ALINEA",
+      "noId": "877a64d1-2c3e-3f48-9355-87109a953e61",
+      "mensagem": "Sequência não consecutiva: k) → m) (esperado ordinal 12). Marcador preservado."
+    },
+    "fontes": [
+      {
+        "tipo": "ALINEA",
+        "marcador": "m)",
+        "paginaFisica": 120,
+        "paginaImpressa": "6-7",
+        "indice": 7,
+        "ancora": null,
+        "bbox": [
+          0.137,
+          0.329,
+          0.906,
+          0.372
+        ],
+        "continuaAnterior": false
+      }
+    ],
+    "marcador": "m)",
+    "texto": "m) planilha de compatibilização SIAFI X SISBENS (CADBEM) - DEMAIS UGE (disponível na página da DFM na intranet, na opção/aba Contabilidade).",
+    "hierarquia": [
+      "CAPÍTULO 6. PRESTAÇÃO DE CONTAS",
+      "6.4. PRESTAÇÃO DE CONTAS POR INÍCIO DE GESTÃO",
+      "6.4.1. Documentos para Prestação de Contas, por início de Gestão, das OMCI, OMCE, OMCN e OMPS"
+    ],
+    "conferencia": "Texto conferido com os blocos do JSON de origem.",
+    "decisao": "Preservar literalmente para o teste local; eventual correção exige conferência do PDF original."
+  },
+  {
+    "alerta": {
+      "codigo": "HIFENIZACAO_AMBIGUA",
+      "noId": "c4c3c7eb-5097-3011-aaf4-535cf9afbc10",
+      "mensagem": "Palavra cortada entre linhas; conferir se o hífen pertence à grafia original."
+    },
+    "fontes": [
+      {
+        "tipo": "SUBALINEA",
+        "marcador": "III)",
+        "paginaFisica": 138,
+        "paginaImpressa": "8-3",
+        "indice": 17,
+        "ancora": null,
+        "bbox": [
+          0.138,
+          0.668,
+          0.906,
+          0.711
+        ],
+        "continuaAnterior": false
+      }
+    ],
+    "marcador": "III)",
+    "texto": "III) demonstrar os atos de movimentação de bens móveis, de forma a consolidá-\nlos com o restante da MB;",
+    "hierarquia": [
+      "CAPÍTULO 8. SISTEMA DE CONTROLE DE BENS DA MB (SISBENS)",
+      "8.2. SISBENS",
+      "8.2.4. Módulo CADBEM do SISBENS",
+      "b) esse módulo permite a automação dos procedimentos definidos nestas Normas, auxiliando, assim, o cumprimento das seguintes funções:"
+    ],
+    "conferencia": "Texto conferido com os blocos do JSON de origem.",
+    "decisao": "Preservar literalmente para o teste local; eventual correção exige conferência do PDF original."
+  },
+  {
+    "alerta": {
+      "codigo": "HIFENIZACAO_AMBIGUA",
+      "noId": "81dc2cd5-1ffb-3fd7-9dcc-29644764b5fa",
+      "mensagem": "Palavra cortada entre linhas; conferir se o hífen pertence à grafia original."
+    },
+    "fontes": [
+      {
+        "tipo": "TEXTO",
+        "marcador": null,
+        "paginaFisica": 139,
+        "paginaImpressa": "8-4",
+        "indice": 20,
+        "ancora": null,
+        "bbox": [
+          0.137,
+          0.851,
+          0.907,
+          0.919
+        ],
+        "continuaAnterior": false
+      },
+      {
+        "tipo": "TEXTO",
+        "marcador": null,
+        "paginaFisica": 140,
+        "paginaImpressa": "8-5",
+        "indice": 2,
+        "ancora": null,
+        "bbox": [
+          0.137,
+          0.069,
+          0.907,
+          0.138
+        ],
+        "continuaAnterior": true
+      }
+    ],
+    "marcador": null,
+    "texto": "Com o propósito de aperfeiçoar o atendimento às OM na ocorrência de falhas operacionais, registros patrimoniais atípicos, paralisação da Gestoria por qualquer fato gerador, bem como as dúvidas sobre a sua operacionalização, o Gestor Patrimonial ou Gestor de Ma-\nterial para Fabricação poderá formalizar suas dúvidas e discrepâncias à DFM, por meio da Notificação de Discrepância do SISBENS (NDS), conforme modelo e instruções para preenchimento constantes do anexo Q destas Normas.",
+    "hierarquia": [
+      "CAPÍTULO 8. SISTEMA DE CONTROLE DE BENS DA MB (SISBENS)",
+      "8.3. NOTIFICAÇÃO DE DISCREPÂNCIA DO SISBENS (NDS)"
+    ],
+    "conferencia": "Texto conferido com os blocos do JSON de origem.",
+    "decisao": "Preservar literalmente para o teste local; eventual correção exige conferência do PDF original."
+  },
+  {
+    "alerta": {
+      "codigo": "OCR_I_OU_L",
+      "noId": "90d91509-c49b-3601-ae04-a291295ce558",
+      "mensagem": "Sequência k) / I) / m): verificar se o I maiúsculo deveria ser l minúsculo."
+    },
+    "fontes": [
+      {
+        "tipo": "SUBALINEA",
+        "marcador": "I)",
+        "paginaFisica": 16,
+        "paginaImpressa": "1-3",
+        "indice": 13,
+        "ancora": null,
+        "bbox": [
+          0.209,
+          0.72,
+          0.534,
+          0.737
+        ],
+        "continuaAnterior": false
+      }
+    ],
+    "marcador": "I)",
+    "texto": "I) Organização Extra-Marinha (OREMA)",
+    "hierarquia": [
+      "CAPÍTULO 1. ESTRUTURA BÁSICA DA GESTÃO PATRIMONIAL",
+      "1.3. ESTRUTURA ORGANIZACIONAL DA GESTÃO PATRIMONIAL",
+      "1.3.1. Para efeito de recebimento, distribuição, consumo e respectivos controles contábeis, fiscais e de tomada de contas dos bens patrimoniais, as OM da MB são classificadas segundo a sua natureza patrimonial, como:",
+      "k) Organização Militar Controladora (OMCON)"
+    ],
+    "conferencia": "Texto conferido com os blocos do JSON de origem.",
+    "decisao": "Preservar literalmente para o teste local; eventual correção exige conferência do PDF original."
+  },
+  {
+    "alerta": {
+      "codigo": "OCR_I_OU_L",
+      "noId": "f43b6c37-9165-311b-a2e5-7f2a012c739d",
+      "mensagem": "Sequência k) / I) / m): verificar se o I maiúsculo deveria ser l minúsculo."
+    },
+    "fontes": [
+      {
+        "tipo": "SUBALINEA",
+        "marcador": "I)",
+        "paginaFisica": 22,
+        "paginaImpressa": "1-9",
+        "indice": 18,
+        "ancora": null,
+        "bbox": [
+          0.19,
+          0.694,
+          0.869,
+          0.711
+        ],
+        "continuaAnterior": false
+      }
+    ],
+    "marcador": "I)",
+    "texto": "I) autorizar a transferência de responsabilidade dos Encarregados de Incumbência;",
+    "hierarquia": [
+      "CAPÍTULO 1. ESTRUTURA BÁSICA DA GESTÃO PATRIMONIAL",
+      "1.5. COMPETÊNCIAS DOS AGENTES DA GESTÃO PATRIMONIAL",
+      "1.5.1. Ordenador de Despesa e seu substituto",
+      "k) promover o ressarcimento dos prejuízos causados à Fazenda Nacional pelos responsáveis, na forma prevista em legislação pertinente;"
+    ],
+    "conferencia": "Texto conferido com os blocos do JSON de origem.",
+    "decisao": "Preservar literalmente para o teste local; eventual correção exige conferência do PDF original."
+  },
+  {
+    "alerta": {
+      "codigo": "OCR_I_OU_L",
+      "noId": "cd3e8c61-a332-3817-844c-55090a07baed",
+      "mensagem": "Sequência k) / I) / m): verificar se o I maiúsculo deveria ser l minúsculo."
+    },
+    "fontes": [
+      {
+        "tipo": "SUBALINEA",
+        "marcador": "I)",
+        "paginaFisica": 24,
+        "paginaImpressa": "1-11",
+        "indice": 5,
+        "ancora": null,
+        "bbox": [
+          0.138,
+          0.173,
+          0.905,
+          0.216
+        ],
+        "continuaAnterior": false
+      }
+    ],
+    "marcador": "I)",
+    "texto": "I) elaborar os processos de despesa de material em excesso, danificado ou extraviado, para autorização do OD;",
+    "hierarquia": [
+      "CAPÍTULO 1. ESTRUTURA BÁSICA DA GESTÃO PATRIMONIAL",
+      "1.5. COMPETÊNCIAS DOS AGENTES DA GESTÃO PATRIMONIAL",
+      "1.5.3. Gestor de Bens Patrimoniais e seus substitutos",
+      "k) encaminhar para a CVAD as informações necessárias para destinação do material em excesso;"
+    ],
+    "conferencia": "Texto conferido com os blocos do JSON de origem.",
+    "decisao": "Preservar literalmente para o teste local; eventual correção exige conferência do PDF original."
+  },
+  {
+    "alerta": {
+      "codigo": "OCR_I_OU_L",
+      "noId": "6c72166d-000b-374d-a34f-9949596e1d01",
+      "mensagem": "Sequência k) / I) / m): verificar se o I maiúsculo deveria ser l minúsculo."
+    },
+    "fontes": [
+      {
+        "tipo": "SUBALINEA",
+        "marcador": "I)",
+        "paginaFisica": 25,
+        "paginaImpressa": "1-12",
+        "indice": 4,
+        "ancora": null,
+        "bbox": [
+          0.09,
+          0.225,
+          0.861,
+          0.293
+        ],
+        "continuaAnterior": false
+      }
+    ],
+    "marcador": "I)",
+    "texto": "I) relativo aos Bens de Estoque no SISTOQUE, extrair mensalmente o DMM, o Termo do Inventário de Bens de Estoque e o Relatório de Movimentação de Material (RMM), após o fechamento do SISBENS;",
+    "hierarquia": [
+      "CAPÍTULO 1. ESTRUTURA BÁSICA DA GESTÃO PATRIMONIAL",
+      "1.5. COMPETÊNCIAS DOS AGENTES DA GESTÃO PATRIMONIAL",
+      "1.5.4. Gestor Patrimonial da OM e seu substituto",
+      "k) relativo aos Bens Móveis no CADBEM, extrair, mensalmente, o Demonstrativo de Movimentação de Bens (DMB), o Termo do Inventário de Bens Móveis e o Demonstrativo da Depreciação do Material por Conta Contábil e Centro de Custo (DDM), após o fechamento do SISBENS;"
+    ],
+    "conferencia": "Texto conferido com os blocos do JSON de origem.",
+    "decisao": "Preservar literalmente para o teste local; eventual correção exige conferência do PDF original."
+  },
+  {
+    "alerta": {
+      "codigo": "OCR_I_OU_L",
+      "noId": "cec079a1-c1d9-3713-a3f4-3b6e48b2fc53",
+      "mensagem": "Sequência k) / I) / m): verificar se o I maiúsculo deveria ser l minúsculo."
+    },
+    "fontes": [
+      {
+        "tipo": "SUBALINEA",
+        "marcador": "I)",
+        "paginaFisica": 27,
+        "paginaImpressa": "1-14",
+        "indice": 7,
+        "ancora": null,
+        "bbox": [
+          0.09,
+          0.277,
+          0.861,
+          0.319
+        ],
+        "continuaAnterior": false
+      }
+    ],
+    "marcador": "I)",
+    "texto": "I) relativo aos Bens de Estoque, emitir, mensalmente, o DMB, demonstrativo contábil ou documento semelhante; e",
+    "hierarquia": [
+      "CAPÍTULO 1. ESTRUTURA BÁSICA DA GESTÃO PATRIMONIAL",
+      "1.5. COMPETÊNCIAS DOS AGENTES DA GESTÃO PATRIMONIAL",
+      "1.5.7. Gestor de Material Controlado e seu substituto",
+      "k) relativo aos Bens Móveis, emitir, mensalmente, o DMB ou demonstrativo contábil ou outro documento semelhante;"
+    ],
+    "conferencia": "Texto conferido com os blocos do JSON de origem.",
+    "decisao": "Preservar literalmente para o teste local; eventual correção exige conferência do PDF original."
+  },
+  {
+    "alerta": {
+      "codigo": "OCR_I_OU_L",
+      "noId": "365eb5ae-f54b-3aad-8b66-cc61550e07ab",
+      "mensagem": "Sequência k) / I) / m): verificar se o I maiúsculo deveria ser l minúsculo."
+    },
+    "fontes": [
+      {
+        "tipo": "SUBALINEA",
+        "marcador": "I)",
+        "paginaFisica": 28,
+        "paginaImpressa": "1-15",
+        "indice": 10,
+        "ancora": null,
+        "bbox": [
+          0.143,
+          0.459,
+          0.906,
+          0.503
+        ],
+        "continuaAnterior": false
+      }
+    ],
+    "marcador": "I)",
+    "texto": "I) arquivar os documentos componentes das prestações de contas (NMB, notas fiscais e etc.), para efeito de auditoria externa e interna;",
+    "hierarquia": [
+      "CAPÍTULO 1. ESTRUTURA BÁSICA DA GESTÃO PATRIMONIAL",
+      "1.5. COMPETÊNCIAS DOS AGENTES DA GESTÃO PATRIMONIAL",
+      "1.5.9. Fiel de Material e seus Ajudantes",
+      "k) arquivar, por incumbência, os TRI;"
+    ],
+    "conferencia": "Texto conferido com os blocos do JSON de origem.",
+    "decisao": "Preservar literalmente para o teste local; eventual correção exige conferência do PDF original."
+  },
+  {
+    "alerta": {
+      "codigo": "OCR_I_OU_L",
+      "noId": "b5a4886c-15b2-3571-9abb-07639234e424",
+      "mensagem": "Sequência k) / I) / m): verificar se o I maiúsculo deveria ser l minúsculo."
+    },
+    "fontes": [
+      {
+        "tipo": "SUBALINEA",
+        "marcador": "I)",
+        "paginaFisica": 29,
+        "paginaImpressa": "1-16",
+        "indice": 9,
+        "ancora": null,
+        "bbox": [
+          0.09,
+          0.303,
+          0.859,
+          0.346
+        ],
+        "continuaAnterior": false
+      }
+    ],
+    "marcador": "I)",
+    "texto": "I) nas OMCI/OMCE, acusar recebimento, no SIAFI, dos bens de estoque transferidos por outra OMCI/OMCE, fornecido por OMF ou adquirido por OME ou OMA;",
+    "hierarquia": [
+      "CAPÍTULO 1. ESTRUTURA BÁSICA DA GESTÃO PATRIMONIAL",
+      "1.5. COMPETÊNCIAS DOS AGENTES DA GESTÃO PATRIMONIAL",
+      "1.5.10. Fiel de Suprimento e seus Ajudantes",
+      "k) arquivar os documentos que compõem as prestações de contas (NMB, notas fiscais etc.), para efeito de auditoria externa e interna;"
+    ],
+    "conferencia": "Texto conferido com os blocos do JSON de origem.",
+    "decisao": "Preservar literalmente para o teste local; eventual correção exige conferência do PDF original."
+  },
+  {
+    "alerta": {
+      "codigo": "OCR_I_OU_L",
+      "noId": "47e88345-3bbf-3e59-bc50-a36f14d0fe0c",
+      "mensagem": "Sequência k) / I) / m): verificar se o I maiúsculo deveria ser l minúsculo."
+    },
+    "fontes": [
+      {
+        "tipo": "SUBALINEA",
+        "marcador": "I)",
+        "paginaFisica": 41,
+        "paginaImpressa": "2-10",
+        "indice": 4,
+        "ancora": null,
+        "bbox": [
+          0.209,
+          0.147,
+          0.79,
+          0.163
+        ],
+        "continuaAnterior": false
+      }
+    ],
+    "marcador": "I)",
+    "texto": "I) produção de OMPS, resultante da transformação de matéria-prima;",
+    "hierarquia": [
+      "CAPÍTULO 2. CONTROLE PATRIMONIAL",
+      "2.6. MOVIMENTAÇÃO DE RECEITA",
+      "2.6.1. Receita",
+      "k) achado fora de carga na OM;"
+    ],
+    "conferencia": "Texto conferido com os blocos do JSON de origem.",
+    "decisao": "Preservar literalmente para o teste local; eventual correção exige conferência do PDF original."
+  },
+  {
+    "alerta": {
+      "codigo": "OCR_I_OU_L",
+      "noId": "4b3b1a11-bb85-3c09-aa19-b9903a862a4e",
+      "mensagem": "Sequência k) / I) / m): verificar se o I maiúsculo deveria ser l minúsculo."
+    },
+    "fontes": [
+      {
+        "tipo": "SUBALINEA",
+        "marcador": "I)",
+        "paginaFisica": 48,
+        "paginaImpressa": "2-17",
+        "indice": 2,
+        "ancora": null,
+        "bbox": [
+          0.137,
+          0.069,
+          0.907,
+          0.138
+        ],
+        "continuaAnterior": false
+      }
+    ],
+    "marcador": "I)",
+    "texto": "I) a culpa caracteriza-se por ação ou omissão voluntária dos responsáveis, mas não intencional, os quais podem se apresentar como imperitos, inaptos, imprudentes e negligentes pelo extravio de bens; e",
+    "hierarquia": [
+      "CAPÍTULO 2. CONTROLE PATRIMONIAL",
+      "2.7. MOVIMENTAÇÃO DE DESPESA",
+      "2.7.1. Despesa",
+      "k) saída por extravio de bens em decorrência de culpa ou dolo do responsável, mediante apuração administrativa, conforme a seguir:"
+    ],
+    "conferencia": "Texto conferido com os blocos do JSON de origem.",
+    "decisao": "Preservar literalmente para o teste local; eventual correção exige conferência do PDF original."
+  },
+  {
+    "alerta": {
+      "codigo": "OCR_I_OU_L",
+      "noId": "aafed8cd-fd97-3266-b596-457de385308e",
+      "mensagem": "Sequência k) / I) / m): verificar se o I maiúsculo deveria ser l minúsculo."
+    },
+    "fontes": [
+      {
+        "tipo": "SUBALINEA",
+        "marcador": "I)",
+        "paginaFisica": 48,
+        "paginaImpressa": "2-17",
+        "indice": 5,
+        "ancora": null,
+        "bbox": [
+          0.137,
+          0.225,
+          0.907,
+          0.267
+        ],
+        "continuaAnterior": false
+      }
+    ],
+    "marcador": "I)",
+    "texto": "I) baixa da redução a valor recuperável do patrimônio das OM, conforme procedimentos previstos no Capítulo 7 destas Normas; e",
+    "hierarquia": [
+      "CAPÍTULO 2. CONTROLE PATRIMONIAL",
+      "2.7. MOVIMENTAÇÃO DE DESPESA",
+      "2.7.1. Despesa",
+      "k) saída por extravio de bens em decorrência de culpa ou dolo do responsável, mediante apuração administrativa, conforme a seguir:"
+    ],
+    "conferencia": "Texto conferido com os blocos do JSON de origem.",
+    "decisao": "Preservar literalmente para o teste local; eventual correção exige conferência do PDF original."
+  },
+  {
+    "alerta": {
+      "codigo": "OCR_I_OU_L",
+      "noId": "b459c212-e817-3c17-94aa-8ca006ca044a",
+      "mensagem": "Sequência k) / I) / m): verificar se o I maiúsculo deveria ser l minúsculo."
+    },
+    "fontes": [
+      {
+        "tipo": "SUBALINEA",
+        "marcador": "I)",
+        "paginaFisica": 115,
+        "paginaImpressa": "6-2",
+        "indice": 6,
+        "ancora": null,
+        "bbox": [
+          0.139,
+          0.147,
+          0.908,
+          0.215
+        ],
+        "continuaAnterior": false
+      }
+    ],
+    "marcador": "I)",
+    "texto": "I) relatórios de NMB do CADBEM de exclusão e transferência, impressos e devidamente assinados pelos Agentes da Gestão Patrimonial (NMB tipos 2102, 2201, 2202, 2203, 2204, 2301, 2302, 2501 e 2512);",
+    "hierarquia": [
+      "CAPÍTULO 6. PRESTAÇÃO DE CONTAS",
+      "6.2. ORGANIZAÇÃO DA PRESTAÇÃO DE CONTAS MENSAL",
+      "6.2.1. Documentos para Prestação de Contas Mensal das OMCI, OMCN, OMCE e OMPS",
+      "k) RMM do estoque para fabricação, quando houver;"
+    ],
+    "conferencia": "Texto conferido com os blocos do JSON de origem.",
+    "decisao": "Preservar literalmente para o teste local; eventual correção exige conferência do PDF original."
+  },
+  {
+    "alerta": {
+      "codigo": "OCR_I_OU_L",
+      "noId": "73d1d6f3-95de-3f33-b250-628b8066a5c0",
+      "mensagem": "Sequência k) / I) / m): verificar se o I maiúsculo deveria ser l minúsculo."
+    },
+    "fontes": [
+      {
+        "tipo": "SUBALINEA",
+        "marcador": "I)",
+        "paginaFisica": 118,
+        "paginaImpressa": "6-5",
+        "indice": 9,
+        "ancora": null,
+        "bbox": [
+          0.208,
+          0.537,
+          0.8,
+          0.555
+        ],
+        "continuaAnterior": false
+      }
+    ],
+    "marcador": "I)",
+    "texto": "I) cópia da GRU, no caso de venda de bens ou recolhimento de seguro;",
+    "hierarquia": [
+      "CAPÍTULO 6. PRESTAÇÃO DE CONTAS",
+      "6.2. ORGANIZAÇÃO DA PRESTAÇÃO DE CONTAS MENSAL",
+      "6.2.4. Documentos para Prestação de Contas Mensal das Adidâncias",
+      "k) Termo do Inventário dos Bens Móveis, devidamente assinado e compatibilizado com o DMB e DDM;"
+    ],
+    "conferencia": "Texto conferido com os blocos do JSON de origem.",
+    "decisao": "Preservar literalmente para o teste local; eventual correção exige conferência do PDF original."
+  },
+  {
+    "alerta": {
+      "codigo": "OCR_I_OU_L",
+      "noId": "e2b0c186-a78a-3c88-a679-e03c8564b236",
+      "mensagem": "Sequência k) / I) / m): verificar se o I maiúsculo deveria ser l minúsculo."
+    },
+    "fontes": [
+      {
+        "tipo": "SUBALINEA",
+        "marcador": "I)",
+        "paginaFisica": 120,
+        "paginaImpressa": "6-7",
+        "indice": 6,
+        "ancora": null,
+        "bbox": [
+          0.138,
+          0.277,
+          0.906,
+          0.319
+        ],
+        "continuaAnterior": false
+      }
+    ],
+    "marcador": "I)",
+    "texto": "I) cópia da mensagem para a DFM informando a implantação da Gestoria Patrimonial; e",
+    "hierarquia": [
+      "CAPÍTULO 6. PRESTAÇÃO DE CONTAS",
+      "6.4. PRESTAÇÃO DE CONTAS POR INÍCIO DE GESTÃO",
+      "6.4.1. Documentos para Prestação de Contas, por início de Gestão, das OMCI, OMCE, OMCN e OMPS",
+      "k) cópia da Ordem de Serviço designando os Agentes Responsáveis da Gestão Patrimonial da OM;"
+    ],
+    "conferencia": "Texto conferido com os blocos do JSON de origem.",
+    "decisao": "Preservar literalmente para o teste local; eventual correção exige conferência do PDF original."
+  }
+]
