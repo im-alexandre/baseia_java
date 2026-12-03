@@ -1,67 +1,130 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Java AI Lab</title>
-    <style>
-        body { max-width: 960px; margin: 32px auto; padding: 0 16px; font-family: system-ui, sans-serif; }
-        label { display: block; margin: 16px 0 6px; }
-        select, textarea, button { padding: 10px; font: inherit; }
-        textarea, pre { box-sizing: border-box; width: 100%; }
-        textarea { resize: vertical; }
-        button { margin-top: 12px; cursor: pointer; }
-        pre { height: 420px; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; padding: 12px; border: 1px solid #aaa; border-radius: 4px; background: white; font: inherit; }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Consulta ao acervo · BaseIA</title>
+  <style>
+    :root{color-scheme:light;--ink:#172e40;--muted:#536b7b;--line:#d6e1e7;--accent:#14665d;--paper:#fff;--bg:#f3f6f7}
+    *{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,sans-serif}
+    header{background:var(--ink);color:white;border-bottom:4px solid #4b9e92}header>div,main{max-width:1060px;margin:auto;padding:28px 24px}
+    header>div{display:flex;justify-content:space-between;align-items:center;gap:20px}.brand{font-size:18px;font-weight:750;letter-spacing:.08em}.tag{font-size:13px;color:#d0e1e9}
+    h1{font-size:clamp(26px,4vw,36px);line-height:1.2;margin:6px 0 12px}h2{font-size:18px;margin:0}p{margin:0 0 18px}.intro{color:var(--muted);max-width:720px}
+    .search{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:24px;margin:24px 0}label{display:block;font-weight:650;margin-bottom:9px}
+    textarea{width:100%;min-height:95px;resize:vertical;font:inherit;padding:12px;border:1px solid #8da3af;border-radius:7px;color:var(--ink)}textarea:focus{outline:3px solid #b1dcd4;border-color:var(--accent)}
+    .actions{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:12px}.hint{color:var(--muted);font-size:13px}button{background:var(--accent);border:0;border-radius:7px;color:white;font:inherit;font-weight:650;padding:11px 22px;cursor:pointer}button:hover{background:#0d514a}button:disabled{opacity:.6;cursor:wait}
+    #status{min-height:28px;margin:12px 0;color:var(--muted)}#status.error{color:#a02d28}.summary{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin:26px 0 16px}.collection{color:var(--muted);font-size:13px;overflow-wrap:anywhere}
+    article{background:var(--paper);border:1px solid var(--line);border-radius:10px;margin:0 0 20px;overflow:hidden}.result-head{display:flex;justify-content:space-between;gap:14px;padding:18px 22px;border-bottom:1px solid var(--line);background:#fafcfc}.source{font-weight:700}.meta{color:var(--muted);font-size:13px}.score{white-space:nowrap;color:var(--accent);font-size:13px}
+    .result-body{padding:20px 22px}.hierarchy{margin:0 0 22px;border-left:3px solid #76aea3;padding-left:16px}.level{display:grid;grid-template-columns:105px minmax(0,1fr);gap:10px;padding:4px 0}.level dt{font-size:14px;color:var(--muted)}.level dd{margin:0;font-size:14px;overflow-wrap:anywhere}.text-label{font-size:13px;font-weight:750;color:var(--accent);margin-bottom:7px}.excerpt{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.75}.badge{display:inline-block;border:1px solid #d1b980;border-radius:4px;padding:1px 7px;color:#755813;font-size:12px;margin-left:8px}
+    footer{color:var(--muted);font-size:13px;margin:32px 0 18px}#empty{border:1px dashed #b9cbd3;border-radius:10px;padding:28px;color:var(--muted);text-align:center}
+    @media(max-width:600px){header>div,main{padding:22px 16px}.search{padding:18px}.actions{align-items:stretch;flex-direction:column}.level{grid-template-columns:80px minmax(0,1fr)}.result-head,.result-body{padding:16px}.result-head{flex-wrap:wrap}.tag{max-width:140px;text-align:right}}
+  </style>
 </head>
 <body>
-    <h1>Java AI Lab</h1>
-
-    <form action="http://localhost:8080/agent" method="get">
-        <label for="controller">Controller</label>
-        <select id="controller" onchange="this.form.action = this.value">
-            <option value="http://localhost:8080/agent">Agent</option>
-            <option value="http://localhost:8080/rag">RAG</option>
-            <option value="http://localhost:8080/chat">Chat</option>
-            <option value="http://localhost:8080/retrieval">Retrieval</option>
-        </select>
-
-        <label for="pergunta">Pergunta</label>
-        <textarea id="pergunta" name="pergunta" rows="3" required></textarea>
-
-        <button type="submit">Enviar</button>
+  <header><div><span class="brand">BASEIA / ACERVO</span><span class="tag">Normas e legislação</span></div></header>
+  <main>
+    <h1>Encontre o trecho na fonte.</h1>
+    <p class="intro">Escreva uma pergunta para recuperar os 10 trechos mais próximos no acervo. Cada resultado mostra o caminho do capítulo até o dispositivo e o texto recuperado.</p>
+    <form id="search" class="search">
+      <label for="question">Sua pergunta</label>
+      <textarea id="question" name="pergunta" maxlength="2000" required placeholder="Ex.: Quais são as responsabilidades na gestão de bens patrimoniais?"></textarea>
+      <div class="actions"><span class="hint">Busca semântica · até 10 resultados</span><button id="submit" type="submit">Buscar no acervo</button></div>
     </form>
+    <div id="status" role="status" aria-live="polite"></div>
+    <div id="summary" class="summary" hidden><h2 id="count"></h2><span id="collection" class="collection"></span></div>
+    <div id="empty">Os resultados aparecerão aqui, com a hierarquia e a referência de origem.</div>
+    <section id="results" aria-label="Trechos recuperados"></section>
+    <footer>A pontuação expressa similaridade semântica. Os trechos são apresentados conforme indexados na fonte.</footer>
+  </main>
+  <script>
+    const form = document.querySelector('#search');
+    const button = document.querySelector('#submit');
+    const status = document.querySelector('#status');
+    const results = document.querySelector('#results');
 
-    <h2>Resposta</h2>
-    <pre id="resposta" aria-live="polite"></pre>
+    /** Cria elementos com textContent: conteúdo das fontes nunca é executado como HTML. */
+    function element(tag, className, text) {
+      const node = document.createElement(tag);
+      if (className) node.className = className;
+      if (text !== undefined && text !== null) node.textContent = text;
+      return node;
+    }
 
-    <script>
-        const form = document.querySelector('form');
-        const resposta = document.querySelector('#resposta');
-        const enviar = form.querySelector('button');
+    /** No MinerU, ARTIGO e INCISO representam seção numérica e item; no HTML, dispositivos legais. */
+    function typeLabel(type, format) {
+      const labels = {CAPITULO:'Capítulo',SECAO:'Seção',SUBSECAO:'Subseção',ANEXO:'Anexo',ARTIGO:'Artigo',INCISO:'Inciso',PARAGRAFO:'Parágrafo',ALINEA:'Alínea',SUBALINEA:'Subalínea',TITULO_ANEXO:'Título',TEXTO:'Texto',LISTA:'Lista',TABELA:'Tabela',EQUACAO:'Equação'};
+      if (format === 'MINERU' && type === 'ARTIGO') return 'Seção';
+      if (format === 'MINERU' && type === 'INCISO') return 'Item';
+      return labels[type] || type || 'Nível';
+    }
 
-        form.addEventListener('submit', async (event) => {
-            event.preventDefault();
-            const url = new URL(form.action);
-            url.search = new URLSearchParams(new FormData(form)).toString();
-            enviar.disabled = true;
-            resposta.textContent = 'Consultando...';
+    /** Evita repetir o marcador já presente no rótulo; não separa ou inventa títulos na fonte. */
+    function levelText(level) {
+      const marker = level.marcador || '';
+      let title = level.titulo || '';
+      if (marker && title.startsWith(marker)) title = title.slice(marker.length).replace(/^[.\s–—-]+/u, '');
+      const displayMarker = marker.replace(/^CAP[IÍ]TULO\s+/iu, '');
+      return [displayMarker, title].filter(Boolean).join(' — ') || 'Sem rótulo na fonte';
+    }
 
-            try {
-                const response = await fetch(url, { method: form.method });
-                const texto = await response.text();
-                if (!response.ok) {
-                    throw new Error(`Erro HTTP ${response.status}: ${texto}`);
-                }
-                resposta.textContent = url.pathname === '/retrieval'
-                    ? texto.replace(/^ID: [^\r\n]*(?:\r?\n|$)/gm, '')
-                    : texto;
-            } catch (error) {
-                resposta.textContent = `Não foi possível obter a resposta. ${error.message}`;
-            } finally {
-                enviar.disabled = false;
-            }
-        });
-    </script>
+    /** Apresenta proveniência, todos os níveis disponíveis e o texto do ponto em campos separados. */
+    function renderResult(result, index) {
+      const article = element('article');
+      const head = element('div', 'result-head');
+      const origin = element('div');
+      origin.append(element('div', 'source', `${index + 1}. ${result.documento} · ${result.versao}`));
+      let reference = result.formato === 'HTML' ? 'Legislação · HTML' : 'Norma · PDF';
+      if (result.paginaInicial != null) reference += ` · página física ${result.paginaInicial}${result.paginaFinal !== result.paginaInicial ? '–' + result.paginaFinal : ''}`;
+      if (result.ancora) reference += ` · âncora ${result.ancora}`;
+      const meta = element('div', 'meta', reference);
+      if (result.citacao) meta.append(element('span', 'badge', 'Redação citada'));
+      origin.append(meta);
+      head.append(origin, element('span', 'score', `Similaridade ${Number(result.score).toFixed(4)}`));
+      const body = element('div', 'result-body');
+      const hierarchy = element('dl', 'hierarchy');
+      for (const level of result.hierarquia) {
+        const row = element('div', 'level');
+        row.append(element('dt', '', typeLabel(level.tipo, result.formato)), element('dd', '', levelText(level)));
+        hierarchy.append(row);
+      }
+      if (!result.hierarquia.length) hierarchy.append(element('div', 'meta', 'Hierarquia não disponível na fonte.'));
+      body.append(hierarchy, element('div', 'text-label', 'Texto recuperado'), element('div', 'excerpt', result.texto || ''));
+      article.append(head, body);
+      return article;
+    }
+
+    /** Consulta o backend da própria aplicação, mantendo credenciais e vetores fora do navegador. */
+    async function search(event) {
+      event.preventDefault();
+      const question = document.querySelector('#question').value.trim();
+      if (!question) { status.textContent = 'Escreva uma pergunta para buscar.'; return; }
+      button.disabled = true;
+      button.textContent = 'Buscando…';
+      status.className = '';
+      status.textContent = 'Consultando o acervo…';
+      results.replaceChildren();
+      document.querySelector('#summary').hidden = true;
+      document.querySelector('#empty').hidden = true;
+      const started = performance.now();
+      try {
+        const response = await fetch('/retrieval', {method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({pergunta:question})});
+        if (!response.ok) throw new Error(response.status === 400 ? 'Confira a pergunta e tente novamente.' : 'A consulta está indisponível. Confira se a aplicação, os embeddings e o Qdrant estão disponíveis.');
+        const data = await response.json();
+        for (const [index, result] of data.resultados.entries()) results.append(renderResult(result, index));
+        document.querySelector('#count').textContent = `${data.resultados.length} resultados`;
+        document.querySelector('#collection').textContent = `Coleção: ${data.colecao}`;
+        document.querySelector('#summary').hidden = false;
+        status.textContent = `Consulta concluída em ${((performance.now() - started) / 1000).toFixed(1)} s.`;
+        if (!data.resultados.length) { document.querySelector('#empty').textContent = 'Nenhum trecho encontrado nesta coleção.'; document.querySelector('#empty').hidden = false; }
+      } catch (error) {
+        status.className = 'error';
+        status.textContent = error.message;
+      } finally {
+        button.disabled = false;
+        button.textContent = 'Buscar no acervo';
+      }
+    }
+    form.addEventListener('submit', search);
+  </script>
 </body>
 </html>

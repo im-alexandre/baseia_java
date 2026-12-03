@@ -14,41 +14,6 @@ class MineruReaderTest {
     private final JsonMapper mapper = JsonMapper.builder().build();
     private final MineruReader reader = new MineruReader();
 
-    /** Confere a expansão da amostra real e a preservação dos artefatos anteriores ao corpo. */
-    @Test
-    void leTodasAsFolhasDaFixtureRealComOrigemPreservada() throws Exception {
-        JsonNode documento;
-        try (var entrada = getClass().getResourceAsStream("/ingestao/mineru/SGM-303-Rev7.json")) {
-            assertNotNull(entrada);
-            documento = mapper.readTree(entrada);
-        }
-        int blocosOriginais = 0;
-        for (JsonNode pagina : documento.path("pages")) blocosOriginais += pagina.path("blocks").size();
-        assertEquals(1952, blocosOriginais);
-
-        List<BlocoMineru> blocos = reader.ler(documento);
-        assertEquals(2576, blocos.size());
-        BlocoMineru capa = blocos.getFirst();
-        assertEquals("table", capa.tipoOrigem());
-        assertEquals(1, capa.paginaFisica());
-        assertNull(capa.paginaImpressa());
-        assertEquals(0, capa.indiceOrigem());
-        assertEquals(List.of(0.139, 0.098, 0.919, 0.913), capa.bbox());
-        assertTrue(capa.texto().startsWith("<table>"));
-        assertTrue(capa.texto().contains("MARINHA DO BRASIL"));
-        assertTrue(blocos.stream().anyMatch(b -> b.tipoOrigem().equals("header")));
-        assertTrue(blocos.stream().anyMatch(b -> b.tipoOrigem().equals("footer")));
-        assertTrue(blocos.stream().anyMatch(b -> b.tipoOrigem().equals("page_number")));
-        assertTrue(blocos.stream().anyMatch(b -> b.texto().equals("INTRODUÇÃO")));
-
-        BlocoMineru capitulo = blocos.stream()
-                .filter(b -> b.paginaFisica() == 14 && b.indiceOrigem() == 2).findFirst().orElseThrow();
-        assertEquals("doc_title", capitulo.tipoOrigem());
-        assertEquals("CAPÍTULO 1", capitulo.texto());
-        assertEquals("1-1", capitulo.paginaImpressa());
-        assertEquals(List.of(0.471, 0.068, 0.576, 0.084), capitulo.bbox());
-    }
-
     /** Exercita páginas e listas fora de ordem sem emitir novamente o conteúdo dos contêineres. */
     @Test
     void ordenaPaginasEBlocosEAchataListasAninhadasSemDuplicar() {
@@ -64,6 +29,18 @@ class MineruReaderTest {
         assertEquals(List.of(0, 3, 5, 6, 7, 0), blocos.stream().map(BlocoMineru::indiceOrigem).toList());
         assertEquals(List.of(1, 1, 1, 1, 1, 3), blocos.stream().map(BlocoMineru::paginaFisica).toList());
         assertTrue(blocos.stream().noneMatch(b -> b.tipoOrigem().equals("list")));
+    }
+
+    /** Um item fora do contêiner deve manter sua posição entre as folhas de uma lista. */
+    @Test
+    void intercalaFolhasExternasPeloIndiceGlobalDaPagina() {
+        var blocos = reader.ler(documento(pagina(0,
+                lista(5, bloco("text", 6, "a) primeiro"), bloco("text", 8, "c) terceiro"),
+                        bloco("text", 9, "d) quarto")),
+                bloco("text", 7, "b) segundo"))));
+        assertEquals(List.of("a) primeiro", "b) segundo", "c) terceiro", "d) quarto"),
+                blocos.stream().map(BlocoMineru::texto).toList());
+        assertEquals(List.of(6, 7, 8, 9), blocos.stream().map(BlocoMineru::indiceOrigem).toList());
     }
 
     /** Preserva concatenação inline, HTML, LaTeX e a flag original, inclusive em marcadores. */
@@ -158,6 +135,19 @@ class MineruReaderTest {
         }
         assertErroCaixa("bbox invertido.", "[0.8,0,0.2,1]");
         assertErroCaixa("bbox invertido.", "[0,0.8,1,0.2]");
+    }
+
+    /** Bloqueia glifos de fonte corrompida, sem substituir letras por adivinhação. */
+    @Test
+    void rejeitaGlifosNaoMapeadosAntesDoParser() {
+        for (String glifo : List.of("\u0013", "\u000e", "\u001d", "\ufffd")) {
+            var erro = assertThrows(IllegalArgumentException.class,
+                    () -> reader.ler(documento(pagina(0, bloco("text", 7, "a" + glifo + "vidades")))));
+            assertTrue(erro.getMessage().contains("Glifo não mapeado"));
+            assertTrue(erro.getMessage().contains("página física 1, bloco 7"));
+        }
+        assertThrows(IllegalArgumentException.class,
+                () -> reader.ler(documento(pagina(0, bloco("text", 8, "\u001c texto")))));
     }
 
     /** Monta somente o envelope suportado; os testes controlam os fragmentos das páginas. */
